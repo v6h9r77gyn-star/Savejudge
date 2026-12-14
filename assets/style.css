@@ -558,13 +558,22 @@ code {
   display: inline-flex; align-items: baseline; gap: 5px;
   border: 1px solid var(--line); border-radius: 999px;
   padding: 4px 11px; font-size: 12px; color: var(--ink-soft); background: var(--card);
+  font-family: inherit; cursor: pointer; transition: background .15s, border-color .15s, color .15s;
 }
+.cs-chip:hover { border-color: var(--ink-faint); }
+.cs-chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.cs-chip.is-active { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.cs-chip.is-active b { color: var(--paper); }
 .cs-chip b { font-size: 14px; color: var(--ink); font-variant-numeric: tabular-nums; }
 .cs-chip.is-yes { border-color: rgba(107, 74, 143, .4); }
 .cs-chip.is-yes b { color: var(--cat-legal); }
 .cs-chip.is-no b { color: var(--ink-faint); }
 .cs-chip.is-soon { border-style: dashed; }
 .cs-chip.is-soon b { color: var(--gold); }
+.cs-chip.is-active.is-yes { border-style: solid; background: var(--cat-legal); border-color: var(--cat-legal); }
+.cs-chip.is-active.is-no { border-style: solid; background: var(--ink-faint); border-color: var(--ink-faint); }
+.cs-chip.is-active.is-soon { border-style: solid; background: var(--gold); border-color: var(--gold); }
+.cs-chip.is-active.is-yes b, .cs-chip.is-active.is-no b, .cs-chip.is-active.is-soon b { color: #fff; }
 .cs-note { font-size: 11.5px; color: var(--ink-faint); }
 .court-table {
   border: 1px solid var(--line); border-radius: var(--radius);

@@ -17,6 +17,10 @@ GLOBAL = sum(1 for i in DATA if i["category"] in ("intlorg", "foreign"))
 GYEONGBUK_UNIV = sum(1 for i in DATA if i["category"] == "university" and i["region"] == "경북")
 AGG_TOTAL = json.load(open("/workspace/judicial-map/data/declarations.json", encoding="utf-8"))["regions"]["aggregate"]["total_universities"]
 COURTS = len(json.load(open("/workspace/judicial-map/data/declarations.json", encoding="utf-8"))["courts"]["items"])
+CROWS = json.load(open("/workspace/judicial-map/data/declarations.json", encoding="utf-8"))["courts"]["items"]
+C_YES = sum(1 for r in CROWS if r["status"] == "표명")
+C_NO = sum(1 for r in CROWS if r["status"] == "없음")
+C_SOON = sum(1 for r in CROWS if r["status"] == "예정")
 PAGE = 24
 
 
@@ -133,7 +137,7 @@ def run(pw, label, viewport, dpr=2, full=False):
     pg.locator("#timeline-section").scroll_into_view_if_needed()
     pg.wait_for_timeout(400)
     tl = pg.locator("#timeline li").count()
-    check(f"[{label}] 타임라인 11개", tl == 11, tl)
+    check(f"[{label}] 타임라인 12개", tl == 12, tl)
     line_pts = pg.locator("#chart-line svg circle.dot").count()
     bars = pg.locator("#chart-bar svg rect.bar").count()
     check(f"[{label}] 라인차트 8포인트", line_pts == 8, line_pts)
@@ -147,6 +151,21 @@ def run(pw, label, viewport, dpr=2, full=False):
     check(f"[{label}] 판사회의 표 {COURTS}행", ct == COURTS, ct)
     soon = pg.locator("#court-table .ct-row.is-soon").count()
     check(f"[{label}] 판사회의 예정 행 표시", soon >= 1, soon)
+    # 판사회의 상단 칩 필터
+    pg.locator('#court-summary button[data-court="표명"]').click()
+    pg.wait_for_timeout(200)
+    yes_rows = pg.locator("#court-table .ct-row:not(.ct-head)").count()
+    check(f"[{label}] 칩 '입장 표명' 필터 {C_YES}행", yes_rows == C_YES, yes_rows)
+    pg.locator('#court-summary button[data-court="예정"]').click()
+    pg.wait_for_timeout(200)
+    soon_rows = pg.locator("#court-table .ct-row:not(.ct-head)").count()
+    check(f"[{label}] 칩 '예정' 필터 {C_SOON}행", soon_rows == C_SOON, soon_rows)
+    pressed = pg.locator('#court-summary button[data-court="예정"]').get_attribute("aria-pressed")
+    check(f"[{label}] 칩 aria-pressed 반영", pressed == "true", pressed)
+    pg.screenshot(path=f"{OUT}/{prefix}-08-courts-filter.png")
+    pg.locator('#court-summary button[data-court="all"]').click()
+    pg.wait_for_timeout(200)
+    check(f"[{label}] 칩 '전체' 복귀 {COURTS}행", pg.locator("#court-table .ct-row:not(.ct-head)").count() == COURTS)
     pg.screenshot(path=f"{OUT}/{prefix}-08-courts.png")
 
     # 목록 섹션

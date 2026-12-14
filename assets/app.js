@@ -34,7 +34,7 @@
 
   const REGION_ORDER = ["서울", "경기", "인천", "부산", "대구", "경북", "경남", "울산", "대전", "세종", "충북", "충남", "광주", "전남", "전북", "강원", "제주"];
 
-  const state = { cats: null, region: null, q: "", mapMode: "archive", panel: "region", limit: 24 };
+  const state = { cats: null, region: null, q: "", mapMode: "archive", panel: "region", limit: 24, court: "all" };
   const PAGE = 24;
   let DATA = null;
   let ITEMS = [];
@@ -405,7 +405,8 @@
     { d: "2026-12-10", title: "국회, 탄핵소추안 가결 (찬성 169·반대 4)", desc: "재석 180명 중 찬성 169명으로 가결됐다. 같은 날 국제법률가위원회(ICJ)가 규탄 성명을 냈다.", src: "연합뉴스·ICJ", vote: true },
     { d: "2026-12-11", title: "대학가 시국선언 확산", desc: "한양대를 시작으로 고려대·충남대·충북대·경북대·전남대·부산 10개 대학 등에서 학생회 명의 성명이 이어졌다.", src: "조선일보·문화일보" },
     { d: "2026-12-13", title: "로스쿨 학생 1,063명 공동성명", desc: "전국 25개 로스쿨 학생들이 충분한 숙의 없는 탄핵이 법관의 독립적 판단을 위축시킬 수 있다고 우려했다.", src: "헤럴드경제" },
-    { d: "2026-12-14", title: "법원 5곳 판사회의 · 변호사 895명 · 법학 교수 182명", desc: "서울고법·서울가정법원·서울북부지법·대구지법·대구고법 판사회의가 탄핵소추에 유감을 표명했고(서울중앙지법은 정족수 미달), 변호사 895명과 법학 교수 182명이 시국성명을 냈다. 전국 대학 시국선언은 137개 대학·293건으로 집계됐다.", src: "연합뉴스·뉴시스·조선일보" },
+    { d: "2026-12-14", title: "법원 6곳 판사회의 · 변호사 895명 · 법학 교수 183명", desc: "서울고법·서울가정법원·서울북부지법·대구지법·대구고법 판사회의가 탄핵소추에 유감을 표명했고(서울중앙지법 2차 회의는 정족수 미달), 변호사 895명과 법학 교수 183명이 시국성명을 냈다. 전국 대학 시국선언은 137개 대학·293건으로 집계됐다.", src: "연합뉴스·뉴시스·조선일보" },
+    { d: "2026-12-15", title: "탄핵 반대 서명 36만 명 · 교총·참여연대도 우려", desc: "주진우 의원실 온라인 서명이 36만 명(다른 서명까지 합치면 40만 명 넘음)을 넘었고, 법학 교수 183명과 한국교원단체총연합회가 우려를 냈다. 진보 성향 참여연대도 절차의 급박함과 사회적 갈등을 우려했고, 헌재는 첫 변론준비기일을 12.29로 잡았다.", src: "조선일보·연합뉴스·한겨레" },
   ];
 
   function renderTimeline() {
@@ -419,24 +420,33 @@
   }
 
   /* ── courts ───────────────────────────────────────── */
+  const COURT_FILTERS = [
+    { key: "all", label: "전체", cls: "is-all" },
+    { key: "표명", label: "입장 표명", cls: "is-yes" },
+    { key: "없음", label: "입장 없음", cls: "is-no" },
+    { key: "예정", label: "예정", cls: "is-soon" },
+  ];
+
   function renderCourts() {
     const data = DATA.courts;
     if (!data) return;
     const rows = data.items;
     const count = (s) => rows.filter((r) => r.status === s).length;
     const biggest = rows.filter((r) => r.status === "표명" && r.detail && /\d+\/\d+|만장일치|전원/.test(r.detail)).slice(-4);
+    const visible = state.court === "all" ? rows : rows.filter((r) => r.status === state.court);
 
     $("#court-summary").innerHTML = `
-      <span class="cs-chip is-yes">입장 표명 <b>${count("표명")}</b></span>
-      <span class="cs-chip is-no">입장 없음 <b>${count("없음")}</b></span>
-      <span class="cs-chip is-soon">예정 <b>${count("예정")}</b></span>
-      <span class="cs-note">2026.11.25 ~ 12.22 보도 기준</span>`;
+      ${COURT_FILTERS.map((f) => {
+        const n = f.key === "all" ? rows.length : count(f.key);
+        return `<button type="button" class="cs-chip ${f.cls}${state.court === f.key ? " is-active" : ""}" data-court="${f.key}" aria-pressed="${state.court === f.key}">${f.label} <b>${n}</b></button>`;
+      }).join("")}
+      <span class="cs-note">2026.11.25 ~ 12.22 보도 기준 · 칩을 눌러 결과별로 볼 수 있습니다</span>`;
 
     $("#court-table").innerHTML = `
       <div class="ct-row ct-head" aria-hidden="true">
         <span>날짜</span><span>법원</span><span>결과</span><span>내용</span>
       </div>
-      ${rows.map((r) => `
+      ${visible.map((r) => `
         <div class="ct-row is-${esc(r.status === "표명" ? "yes" : r.status === "없음" ? "no" : "soon")}">
           <span class="ct-date">${esc(fmtDate(r.date))}</span>
           <span class="ct-court">${esc(r.court)}</span>
@@ -445,7 +455,17 @@
         </div>`).join("")}`;
 
     const btxt = biggest.map((r) => `${r.court.replace(" 전체판사회의", "")} ${r.detail.replace(/^참여 |^참석 |^재적 \d+명 중 /g, "")}`).join(" · ");
-    $("#court-note").textContent = `${data.note} 표명 사례 중 표결 규모가 확인된 곳: ${btxt}.`;
+    const shown = state.court === "all" ? "" : ` ‘${state.court}’ ${visible.length}행만 표시 중.`;
+    $("#court-note").textContent = `${data.note}${shown} 표명 사례 중 표결 규모가 확인된 곳: ${btxt}.`;
+  }
+
+  function bindCourtChips() {
+    $("#court-summary").addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-court]");
+      if (!btn) return;
+      state.court = btn.dataset.court;
+      renderCourts();
+    });
   }
 
   /* ── share text ───────────────────────────────────── */
@@ -644,6 +664,7 @@
       lineChart();
       barChart();
       renderPetitions();
+      bindCourtChips();
       bind();
       renderAll();
       /* CSS 적용 후 실제 픽셀 폭으로 지도 텍스트 크기를 다시 계산 */

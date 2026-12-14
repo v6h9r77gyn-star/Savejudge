@@ -288,6 +288,7 @@ code {
 .legend .l2 { background: #d5a48e; }
 .legend .l3 { background: #bd775c; }
 .legend .l4 { background: #a2482f; }
+.legend .legend-unit { font-size: 10px; letter-spacing: .01em; color: var(--ink-faint); }
 
 /* ── map ────────────────────────────────────────────── */
 .map-layout {

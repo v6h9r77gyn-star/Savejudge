@@ -133,6 +133,28 @@
     return "#a2482f";
   }
 
+  /* 전국 집계 모드는 값의 범위가 넓어(0~39곳) 같은 5단계를 다른 기준으로 나눕니다 */
+  function colorForNational(n) {
+    if (!n) return "#ece7dc";
+    if (n <= 2) return "#e6cfc1";
+    if (n <= 7) return "#d5a48e";
+    if (n <= 16) return "#bd775c";
+    return "#a2482f";
+  }
+
+  /* 지도 모드에 따라 범례의 단위와 끝값을 바꿔, 색이 무엇을 뜻하는지 어긋나지 않게 합니다 */
+  function renderLegend(national) {
+    const legend = $("#map-legend");
+    if (!legend) return;
+    const swatches = '<i class="l0"></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i>';
+    legend.innerHTML = national
+      ? `<span>0</span>${swatches}<span>17+</span><span class="legend-unit">개 대학</span>`
+      : `<span>0</span>${swatches}<span>11+</span><span class="legend-unit">건</span>`;
+    legend.title = national
+      ? "전국 대학 집계 · 0 / 1~2 / 3~7 / 8~16 / 17개 대학 이상"
+      : "이 아카이브 수록 · 0 / 1~2 / 3~5 / 6~10 / 11건 이상";
+  }
+
   function regionCounts() {
     const m = {};
     ITEMS.forEach((it) => { if (it.region) m[it.region] = (m[it.region] || 0) + 1; });
@@ -179,7 +201,7 @@
       const path = document.createElementNS(svgNS, "path");
       path.setAttribute("d", p.d);
       path.setAttribute("class", "province" + (state.region === key ? " is-selected" : ""));
-      path.style.fill = national ? colorFor(Math.round(n / 3)) : colorFor(n);
+      path.style.fill = national ? colorForNational(n) : colorFor(n);
       path.dataset.region = key;
       const t = document.createElementNS(svgNS, "title");
       t.textContent = `${key} · ${n}${national ? "개 대학" : "건"}`;
@@ -206,7 +228,7 @@
       g.setAttribute("class", "bubble" + (n === 0 ? " is-zero" : "") + (state.region === key ? " is-selected" : ""));
       g.setAttribute("tabindex", "0");
       g.setAttribute("role", "button");
-      g.setAttribute("aria-label", `${key} ${n}건 보기`);
+      g.setAttribute("aria-label", `${key} ${n}${national ? "개 대학" : "건"} 보기`);
       g.addEventListener("keydown", (ev) => {
         if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); toggleRegion(key); }
       });
@@ -227,8 +249,10 @@
       gB.appendChild(g);
     });
 
+    renderLegend(!!national);
+
     $("#map-note").textContent = national
-      ? `전국 대학 시국선언 집계(참고) · ${DATA.regions.aggregate.as_of} 기준 · ${DATA.regions.aggregate.total_universities}개 대학 / ${DATA.regions.aggregate.total_declarations}건. 이 화면의 숫자는 개별 보도로 확인된 대학 수와 다릅니다.`
+      ? `전국 대학 시국선언 집계(참고) · ${DATA.regions.aggregate.as_of} 기준 · ${DATA.regions.aggregate.total_universities}개 대학 / ${DATA.regions.aggregate.total_declarations}건(익명 선언 포함 전체). 집계 사이트 화면은 익명 선언을 빼고 ${DATA.regions.aggregate.default_view.universities}개 대학 / ${DATA.regions.aggregate.default_view.declarations}건으로 보이며, 이 화면의 숫자는 개별 보도로 확인된 대학 수와 다릅니다.`
       : "색과 숫자는 이 아카이브에 수록된 항목 수입니다. '전국' 또는 '해외'로 분류된 법조·언론·국제기구 항목은 지도에 표시되지 않습니다.";
   }
 
@@ -337,9 +361,14 @@
     const ticks = [0, 50, 100, 150];
     const grid = ticks.map((t) => `<line class="grid" x1="${padL}" x2="${W - padR}" y1="${y(t)}" y2="${y(t)}"/>
       <text class="lbl" x="${padL - 7}" y="${y(t) + 3}" text-anchor="end">${t}</text>`).join("");
-    const labelIdx = narrow
-      ? series.map((_, i) => i).filter((i) => i % 2 === 0 || i === series.length - 1)
-      : series.map((_, i) => i);
+    /* 화면 폭에 맞춰 라벨을 균등 간격으로 골라, 10개 시점에서도 겹치지 않게 합니다 */
+    const pickLabels = (count) => {
+      if (count >= series.length) return series.map((_, i) => i);
+      const idx = new Set();
+      for (let j = 0; j < count; j += 1) idx.add(Math.round((j * (series.length - 1)) / (count - 1)));
+      return [...idx].sort((a, b) => a - b);
+    };
+    const labelIdx = narrow ? pickLabels(4) : (W < 760 ? pickLabels(5) : series.map((_, i) => i));
     const labels = labelIdx.map((i) => {
       const s = series[i];
       const lx = x(i), ly = H - padB + 16;
@@ -363,7 +392,7 @@
       ${dots}${labels}
     </svg>`;
     const first = series[0], last = series[series.length - 1];
-    $("#chart-line-foot").innerHTML = `${esc(first.label)} ${first.universities}개 대학 → ${esc(last.label)} ${last.universities}개 대학. 출처: ${series.map((s) => esc(s.source)).join(" · ")}.`;
+    $("#chart-line-foot").innerHTML = `${esc(first.label)} ${first.universities}개 대학 → ${esc(last.label)} ${last.universities}개 대학. 출처: ${[...new Set(series.map((s) => s.source))].map((s) => esc(s)).join(" · ")}.${DATA.trend.note ? ` ${esc(DATA.trend.note)}` : ""}`;
   }
 
   function barChart() {

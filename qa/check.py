@@ -16,6 +16,7 @@ LEGALORG = sum(1 for i in DATA if i["category"] in ("legal", "intlorg"))
 GLOBAL = sum(1 for i in DATA if i["category"] in ("intlorg", "foreign"))
 GYEONGBUK_UNIV = sum(1 for i in DATA if i["category"] == "university" and i["region"] == "경북")
 AGG_TOTAL = json.load(open("/workspace/judicial-map/data/declarations.json", encoding="utf-8"))["regions"]["aggregate"]["total_universities"]
+LINE_POINTS = json.load(open("/workspace/judicial-map/data/declarations.json", encoding="utf-8"))["trend"]["university_series"]
 COURTS = len(json.load(open("/workspace/judicial-map/data/declarations.json", encoding="utf-8"))["courts"]["items"])
 CROWS = json.load(open("/workspace/judicial-map/data/declarations.json", encoding="utf-8"))["courts"]["items"]
 C_YES = sum(1 for r in CROWS if r["status"] == "표명")
@@ -140,8 +141,16 @@ def run(pw, label, viewport, dpr=2, full=False):
     check(f"[{label}] 타임라인 12개", tl == 12, tl)
     line_pts = pg.locator("#chart-line svg circle.dot").count()
     bars = pg.locator("#chart-bar svg rect.bar").count()
-    check(f"[{label}] 라인차트 8포인트", line_pts == 8, line_pts)
+    check(f"[{label}] 라인차트 {len(LINE_POINTS)}포인트", line_pts == len(LINE_POINTS), line_pts)
     check(f"[{label}] 막대차트 4개", bars == 4, bars)
+    legend_archive = pg.locator("#map-legend .legend-unit").inner_text()
+    check(f"[{label}] 범례 단위(수록) '건'", legend_archive == "건", legend_archive)
+    pg.locator("#map-mode-national").click()
+    pg.wait_for_timeout(250)
+    legend_national = pg.locator("#map-legend").inner_text()
+    check(f"[{label}] 범례 단위(전국 집계) '개 대학'", "개 대학" in legend_national and "17+" in legend_national, legend_national)
+    pg.locator("#map-mode-archive").click()
+    pg.wait_for_timeout(200)
     pg.screenshot(path=f"{OUT}/{prefix}-06-timeline.png")
 
     # 법원별 판사회의 현황

@@ -16,6 +16,7 @@ LEGALORG = sum(1 for i in DATA if i["category"] in ("legal", "intlorg"))
 GLOBAL = sum(1 for i in DATA if i["category"] in ("intlorg", "foreign"))
 GYEONGBUK_UNIV = sum(1 for i in DATA if i["category"] == "university" and i["region"] == "경북")
 AGG_TOTAL = json.load(open("/workspace/judicial-map/data/declarations.json", encoding="utf-8"))["regions"]["aggregate"]["total_universities"]
+COURTS = len(json.load(open("/workspace/judicial-map/data/declarations.json", encoding="utf-8"))["courts"]["items"])
 PAGE = 24
 
 
@@ -135,9 +136,18 @@ def run(pw, label, viewport, dpr=2, full=False):
     check(f"[{label}] 타임라인 11개", tl == 11, tl)
     line_pts = pg.locator("#chart-line svg circle.dot").count()
     bars = pg.locator("#chart-bar svg rect.bar").count()
-    check(f"[{label}] 라인차트 7포인트", line_pts == 7, line_pts)
+    check(f"[{label}] 라인차트 8포인트", line_pts == 8, line_pts)
     check(f"[{label}] 막대차트 4개", bars == 4, bars)
     pg.screenshot(path=f"{OUT}/{prefix}-06-timeline.png")
+
+    # 법원별 판사회의 현황
+    pg.locator("#court-section").scroll_into_view_if_needed()
+    pg.wait_for_timeout(300)
+    ct = pg.locator("#court-table .ct-row:not(.ct-head)").count()
+    check(f"[{label}] 판사회의 표 {COURTS}행", ct == COURTS, ct)
+    soon = pg.locator("#court-table .ct-row.is-soon").count()
+    check(f"[{label}] 판사회의 예정 행 표시", soon >= 1, soon)
+    pg.screenshot(path=f"{OUT}/{prefix}-08-courts.png")
 
     # 목록 섹션
     pg.locator("#list-section").scroll_into_view_if_needed()
@@ -152,6 +162,11 @@ def run(pw, label, viewport, dpr=2, full=False):
     ctx.grant_permissions(["clipboard-read", "clipboard-write"])
     pg.locator("#share-btn").click()
     pg.wait_for_timeout(400)
+    pg.locator("#copy-summary").click()
+    pg.wait_for_timeout(400)
+    clip = pg.evaluate("() => navigator.clipboard.readText()")
+    check(f"[{label}] 요약 문구 복사(수록 {TOTAL}건·판사회의 포함)",
+          str(TOTAL) in clip and "법원별 판사회의" in clip, clip[:120])
 
     # 딥링크 상태 복원
     pg.goto(BASE + "?cat=university&region=%EA%B2%BD%EB%B6%81", wait_until="networkidle")

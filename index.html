@@ -7,7 +7,7 @@
 <meta name="description" content="공개 보도와 공식 성명을 기준으로 조희대 대법원장 탄핵소추에 대한 대학·고교·법조·시민사회·언론·외신의 반대·비판·우려 입장을 출처와 함께 정리한 기록 아카이브." />
 <meta name="theme-color" content="#12203a" />
 <meta property="og:title" content="조희대 대법원장 탄핵 반대·우려 의견 지도" />
-<meta property="og:description" content="대학·고교·법조·시민사회·언론·외신의 공개 입장을 지역·분야·시간순으로 정리한 기록 아카이브 (2026.12.14 기준)." />
+<meta property="og:description" content="대학·고교·법조·시민사회·언론·외신의 공개 입장을 지역·분야·시간순으로 정리한 기록 아카이브 (2026.12.15 기준)." />
 <meta property="og:type" content="website" />
 <link rel="stylesheet" href="assets/style.css" />
 </head>
@@ -25,7 +25,7 @@
         지역과 분야, 시간순으로 정리했습니다.
       </p>
       <ul class="meta-chips" aria-label="기준 정보">
-        <li>기준 <b id="meta-asof">2026년 12월 14일 23:40</b></li>
+        <li>기준 <b id="meta-asof">2026년 12월 15일 01:00</b></li>
         <li>수록 <b id="meta-count">—</b></li>
         <li>출처 <b id="meta-sources">—</b>곳</li>
         <li class="chip-note">찬성 입장은 수록하지 않음</li>
@@ -143,6 +143,20 @@
     </div>
   </section>
 
+  <section class="section" id="court-section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>법원별 판사회의 현황</h2>
+          <p class="section-sub">각급 법원이 판사회의를 열어 탄핵소추에 어떤 입장을 냈는지 보도로 확인된 범위에서 정리했습니다. 아직 열리지 않은 회의는 ‘예정’으로 구분합니다.</p>
+        </div>
+      </div>
+      <div class="court-summary" id="court-summary"></div>
+      <div class="court-table" id="court-table"></div>
+      <p class="court-note" id="court-note"></p>
+    </div>
+  </section>
+
   <section class="section" id="list-section">
     <div class="wrap">
       <div class="section-head">
@@ -151,8 +165,10 @@
           <p class="section-sub" id="result-line">—</p>
         </div>
         <div class="share-wrap">
+          <button type="button" class="ghost-btn" id="copy-summary">요약 문구 복사</button>
           <button type="button" class="ghost-btn" id="share-btn">이 화면 링크 복사</button>
           <span class="share-toast" id="share-toast" hidden>링크를 복사했습니다</span>
+          <span class="share-toast" id="copy-toast" hidden>요약 문구를 복사했습니다</span>
         </div>
       </div>
 

@@ -6,9 +6,9 @@
       "detail": 24
     },
     {
-      "name": "[mobile] 결과 줄에 총 201건",
+      "name": "[mobile] 결과 줄에 총 224건",
       "ok": true,
-      "detail": "201건 중 24건 표시 · 총 201건 수록"
+      "detail": "224건 중 24건 표시 · 총 224건 수록"
     },
     {
       "name": "[mobile] 더 보기 버튼 표시",
@@ -21,9 +21,9 @@
       "detail": 48
     },
     {
-      "name": "[mobile] KPI 총계 201",
+      "name": "[mobile] KPI 총계 224",
       "ok": true,
-      "detail": "201건"
+      "detail": "224건"
     },
     {
       "name": "[mobile] 가로 스크롤 없음",
@@ -71,7 +71,7 @@
     {
       "name": "[mobile] 대학 필터(134건 중 24 표시)",
       "ok": true,
-      "detail": "24 / 134건 중 24건 표시 · 총 201건 수록"
+      "detail": "24 / 134건 중 24건 표시 · 총 224건 수록"
     },
     {
       "name": "[mobile] 검색 '부산'",
@@ -79,14 +79,14 @@
       "detail": 12
     },
     {
-      "name": "[mobile] KPI 법조·국제기구 36",
+      "name": "[mobile] KPI 법조·국제기구 41",
       "ok": true,
       "detail": 24
     },
     {
-      "name": "[mobile] 해외·국제기구 패널 10건",
+      "name": "[mobile] 해외·국제기구 패널 12건",
       "ok": true,
-      "detail": 10
+      "detail": 12
     },
     {
       "name": "[mobile] 타임라인 11개",
@@ -94,14 +94,29 @@
       "detail": 11
     },
     {
-      "name": "[mobile] 라인차트 7포인트",
+      "name": "[mobile] 라인차트 8포인트",
       "ok": true,
-      "detail": 7
+      "detail": 8
     },
     {
       "name": "[mobile] 막대차트 4개",
       "ok": true,
       "detail": 4
+    },
+    {
+      "name": "[mobile] 판사회의 표 22행",
+      "ok": true,
+      "detail": 22
+    },
+    {
+      "name": "[mobile] 판사회의 예정 행 표시",
+      "ok": true,
+      "detail": 7
+    },
+    {
+      "name": "[mobile] 요약 문구 복사(수록 224건·판사회의 포함)",
+      "ok": true,
+      "detail": "조희대 대법원장 탄핵 반대·우려 의견 지도 (2026년 12월 15일 01:00 기준)\n조건: 전체\n수록 224건 (대학 134 · 고교·중등 8 · 법조 35 · 시민단체 17 · 언론 18 · 외신 6 · 국제기"
     },
     {
       "name": "[mobile] 딥링크 복원(대학+경북) 12",
@@ -119,9 +134,9 @@
       "detail": 24
     },
     {
-      "name": "[desktop] 결과 줄에 총 201건",
+      "name": "[desktop] 결과 줄에 총 224건",
       "ok": true,
-      "detail": "201건 중 24건 표시 · 총 201건 수록"
+      "detail": "224건 중 24건 표시 · 총 224건 수록"
     },
     {
       "name": "[desktop] 더 보기 버튼 표시",
@@ -134,9 +149,9 @@
       "detail": 48
     },
     {
-      "name": "[desktop] KPI 총계 201",
+      "name": "[desktop] KPI 총계 224",
       "ok": true,
-      "detail": "201건"
+      "detail": "224건"
     },
     {
       "name": "[desktop] 가로 스크롤 없음",
@@ -184,7 +199,7 @@
     {
       "name": "[desktop] 대학 필터(134건 중 24 표시)",
       "ok": true,
-      "detail": "24 / 134건 중 24건 표시 · 총 201건 수록"
+      "detail": "24 / 134건 중 24건 표시 · 총 224건 수록"
     },
     {
       "name": "[desktop] 검색 '부산'",
@@ -192,14 +207,14 @@
       "detail": 12
     },
     {
-      "name": "[desktop] KPI 법조·국제기구 36",
+      "name": "[desktop] KPI 법조·국제기구 41",
       "ok": true,
       "detail": 24
     },
     {
-      "name": "[desktop] 해외·국제기구 패널 10건",
+      "name": "[desktop] 해외·국제기구 패널 12건",
       "ok": true,
-      "detail": 10
+      "detail": 12
     },
     {
       "name": "[desktop] 타임라인 11개",
@@ -207,14 +222,29 @@
       "detail": 11
     },
     {
-      "name": "[desktop] 라인차트 7포인트",
+      "name": "[desktop] 라인차트 8포인트",
       "ok": true,
-      "detail": 7
+      "detail": 8
     },
     {
       "name": "[desktop] 막대차트 4개",
       "ok": true,
       "detail": 4
+    },
+    {
+      "name": "[desktop] 판사회의 표 22행",
+      "ok": true,
+      "detail": 22
+    },
+    {
+      "name": "[desktop] 판사회의 예정 행 표시",
+      "ok": true,
+      "detail": 7
+    },
+    {
+      "name": "[desktop] 요약 문구 복사(수록 224건·판사회의 포함)",
+      "ok": true,
+      "detail": "조희대 대법원장 탄핵 반대·우려 의견 지도 (2026년 12월 15일 01:00 기준)\n조건: 전체\n수록 224건 (대학 134 · 고교·중등 8 · 법조 35 · 시민단체 17 · 언론 18 · 외신 6 · 국제기"
     },
     {
       "name": "[desktop] 딥링크 복원(대학+경북) 12",

@@ -405,7 +405,7 @@
     { d: "2026-12-10", title: "국회, 탄핵소추안 가결 (찬성 169·반대 4)", desc: "재석 180명 중 찬성 169명으로 가결됐다. 같은 날 국제법률가위원회(ICJ)가 규탄 성명을 냈다.", src: "연합뉴스·ICJ", vote: true },
     { d: "2026-12-11", title: "대학가 시국선언 확산", desc: "한양대를 시작으로 고려대·충남대·충북대·경북대·전남대·부산 10개 대학 등에서 학생회 명의 성명이 이어졌다.", src: "조선일보·문화일보" },
     { d: "2026-12-13", title: "로스쿨 학생 1,063명 공동성명", desc: "전국 25개 로스쿨 학생들이 충분한 숙의 없는 탄핵이 법관의 독립적 판단을 위축시킬 수 있다고 우려했다.", src: "헤럴드경제" },
-    { d: "2026-12-14", title: "변호사 895명·법학 교수 182명 시국성명", desc: "법조계와 법학계가 잇따라 성명을 냈고, 전국 대학 시국선언은 137개 대학·293건으로 집계됐다.", src: "연합뉴스·뉴시스" },
+    { d: "2026-12-14", title: "법원 5곳 판사회의 · 변호사 895명 · 법학 교수 182명", desc: "서울고법·서울가정법원·서울북부지법·대구지법·대구고법 판사회의가 탄핵소추에 유감을 표명했고(서울중앙지법은 정족수 미달), 변호사 895명과 법학 교수 182명이 시국성명을 냈다. 전국 대학 시국선언은 137개 대학·293건으로 집계됐다.", src: "연합뉴스·뉴시스·조선일보" },
   ];
 
   function renderTimeline() {
@@ -416,6 +416,77 @@
         <p class="t-desc">${esc(t.desc)}</p>
         <div class="t-src">출처: ${esc(t.src)}</div>
       </li>`).join("");
+  }
+
+  /* ── courts ───────────────────────────────────────── */
+  function renderCourts() {
+    const data = DATA.courts;
+    if (!data) return;
+    const rows = data.items;
+    const count = (s) => rows.filter((r) => r.status === s).length;
+    const biggest = rows.filter((r) => r.status === "표명" && r.detail && /\d+\/\d+|만장일치|전원/.test(r.detail)).slice(-4);
+
+    $("#court-summary").innerHTML = `
+      <span class="cs-chip is-yes">입장 표명 <b>${count("표명")}</b></span>
+      <span class="cs-chip is-no">입장 없음 <b>${count("없음")}</b></span>
+      <span class="cs-chip is-soon">예정 <b>${count("예정")}</b></span>
+      <span class="cs-note">2026.11.25 ~ 12.22 보도 기준</span>`;
+
+    $("#court-table").innerHTML = `
+      <div class="ct-row ct-head" aria-hidden="true">
+        <span>날짜</span><span>법원</span><span>결과</span><span>내용</span>
+      </div>
+      ${rows.map((r) => `
+        <div class="ct-row is-${esc(r.status === "표명" ? "yes" : r.status === "없음" ? "no" : "soon")}">
+          <span class="ct-date">${esc(fmtDate(r.date))}</span>
+          <span class="ct-court">${esc(r.court)}</span>
+          <span class="ct-status">${esc(r.status)}</span>
+          <span class="ct-detail">${esc(r.detail || "")}${r.source && r.source.url ? ` <a href="${esc(r.source.url)}" target="_blank" rel="noopener noreferrer" aria-label="출처 보기">↗</a>` : ""}</span>
+        </div>`).join("")}`;
+
+    const btxt = biggest.map((r) => `${r.court.replace(" 전체판사회의", "")} ${r.detail.replace(/^참여 |^참석 |^재적 \d+명 중 /g, "")}`).join(" · ");
+    $("#court-note").textContent = `${data.note} 표명 사례 중 표결 규모가 확인된 곳: ${btxt}.`;
+  }
+
+  /* ── share text ───────────────────────────────────── */
+  function summaryText() {
+    const list = filtered();
+    const byCat = {};
+    list.forEach((it) => { byCat[it.category] = (byCat[it.category] || 0) + 1; });
+    const catLine = ["university", "school", "legal", "civic", "media", "foreign", "intlorg"]
+      .filter((c) => byCat[c]).map((c) => `${CAT_LABEL[c]} ${byCat[c]}`).join(" · ");
+    const recent = [...list]
+      .sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")))
+      .slice(0, 6)
+      .map((it) => `· ${fmtDate(it.date)} ${it.name} — ${it.summary.split(".")[0].trim()}`);
+    const scope = [];
+    if (state.cats) scope.push(state.cats.map((c) => CAT_LABEL[c]).join("·"));
+    if (state.region) scope.push(state.region);
+    if (state.q) scope.push(`“${state.q}”`);
+    const head = `${DATA.meta.title} (${DATA.meta.as_of_label})`;
+    const filterLine = scope.length ? `조건: ${scope.join(" / ")}` : "조건: 전체";
+    const courts = DATA.courts ? `\n법원별 판사회의: 입장 표명 ${DATA.courts.items.filter((r) => r.status === "표명").length}곳 · 입장 없음 ${DATA.courts.items.filter((r) => r.status === "없음").length}곳 · 예정 ${DATA.courts.items.filter((r) => r.status === "예정").length}곳` : "";
+    return [head, filterLine, `수록 ${list.length}건 (${catLine})`, "", "최근 발표", ...recent, courts,
+      "찬성·중립 입장은 담지 않은 한쪽 입장의 기록입니다.", `출처·전체 목록: ${location.origin}${location.pathname}`].join("\n");
+  }
+
+  async function copyText(text) {
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(text);
+        return true;
+      }
+    } catch (e) { /* 아래 대체 경로 사용 */ }
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.cssText = "position:fixed;top:-1000px;left:0;opacity:0";
+    document.body.appendChild(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
   }
 
   /* ── cards ────────────────────────────────────────── */
@@ -545,13 +616,20 @@
       const url = location.href;
       try {
         if (navigator.share) { await navigator.share({ title: document.title, url }); }
-        else { await navigator.clipboard.writeText(url); }
+        else { await copyText(url); }
         const t = $("#share-toast");
         t.hidden = false;
         setTimeout(() => { t.hidden = true; }, 2200);
       } catch (err) {
         /* 사용자가 공유를 취소한 경우 */
       }
+    });
+    $("#copy-summary").addEventListener("click", async () => {
+      const ok = await copyText(summaryText());
+      const t = $("#copy-toast");
+      t.textContent = ok ? "요약 문구를 복사했습니다" : "복사에 실패했습니다. 화면의 목록을 이용해 주세요";
+      t.hidden = false;
+      setTimeout(() => { t.hidden = true; }, 2600);
     });
   }
 
@@ -562,6 +640,7 @@
       readUrl();
       renderMeta();
       renderTimeline();
+      renderCourts();
       lineChart();
       barChart();
       renderPetitions();

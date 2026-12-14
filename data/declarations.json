@@ -1,0 +1,1994 @@
+{
+  "meta": {
+    "title": "조희대 대법원장 탄핵 반대·우려 의견 지도",
+    "subtitle": "대학·고교·법조·시민사회·언론·외신의 공개 입장 기록",
+    "as_of": "2026-12-14T23:40:00+09:00",
+    "as_of_label": "2026년 12월 14일 23:40 기준",
+    "scope": "공개 보도와 공식 성명을 기준으로, 조희대 대법원장 탄핵소추에 대한 반대·비판·우려 입장을 정리한 기록 아카이브입니다. 탄핵에 찬성하는 입장은 수록하지 않았으며, 이 때문에 전체 여론의 분포를 보여주는 자료가 아닙니다. 각 항목에는 발표 주체·일자·요지와 출처를 함께 표기했고, 확인되지 않은 내용은 넣지 않았습니다.",
+    "context": {
+      "vote": "2026년 12월 10일 국회 본회의에서 조희대 대법원장 탄핵소추안이 재석 180명 중 찬성 169·반대 4·기권 3·무효 4로 가결됐다(국민의힘 불참). 현직 대법원장의 직무가 정지된 것은 헌정 사상 처음이며, 헌법재판소가 2026헌나1 사건으로 심판에 들어갔다.",
+      "vote_source": {
+        "outlet": "연합뉴스 (AFP 인용 보도 포함)",
+        "title": "South Korea lawmakers impeach chief justice in historic first",
+        "date": "2026-12-10",
+        "url": "https://www.bangkokpost.com/world/3370006/south-korea-lawmakers-impeach-chief-justice-in-historic-first"
+      }
+    }
+  },
+  "regions": {
+    "order": [
+      "서울",
+      "부산",
+      "대구",
+      "인천",
+      "광주",
+      "대전",
+      "울산",
+      "세종",
+      "경기",
+      "강원",
+      "충북",
+      "충남",
+      "전북",
+      "전남",
+      "경북",
+      "경남",
+      "제주"
+    ],
+    "aggregate": {
+      "label": "전국 대학 시국선언 집계(참고)",
+      "as_of": "2026-12-14 22:15",
+      "source": {
+        "outlet": "대학시국선언지도",
+        "title": "대학시국선언지도 — 2026",
+        "date": "2026-12-14",
+        "url": "https://desinger-leejunwon.github.io/campus-declaration-map-2026/"
+      },
+      "counts": {
+        "서울": 39,
+        "인천": 2,
+        "경기": 24,
+        "강원": 4,
+        "충북": 4,
+        "충남": 8,
+        "세종": 1,
+        "대전": 8,
+        "전북": 4,
+        "광주": 2,
+        "전남": 2,
+        "대구": 5,
+        "경북": 13,
+        "울산": 3,
+        "부산": 11,
+        "경남": 5,
+        "제주": 2
+      },
+      "total_universities": 137,
+      "total_declarations": 293
+    }
+  },
+  "items": [
+    {
+      "id": "u-snu",
+      "name": "서울대학교",
+      "category": "university",
+      "issuer": "총학생회 단과대학생회장연석회의 운영위원회",
+      "type": "시국선언",
+      "region": "서울",
+      "date": "2026-12-13",
+      "summary": "「민주주의는 절제 위에 선다」 제목의 시국선언문을 발표하고, 헌정 사상 처음으로 대법원장의 직무가 정지되기까지의 과정에 깊은 우려를 표했다. 국회에 이견을 좁히기 위한 숙의와 설득이 충분했는지 국민 앞에 소상히 밝히라고 요구했다.",
+      "quote": "사법부가 권력에 맞서 국민의 권리를 지킬 힘은 판단의 독립성으로부터 나온다.",
+      "source": {
+        "outlet": "파이낸셜뉴스",
+        "title": "‘조희대 탄핵’ 대학가 시국선언 뜯어보니…국회 숙의 부족·사법부 독립 훼손 우려",
+        "date": "2026-12-14",
+        "url": "https://www.fnnews.com/news/202612141403261423"
+      }
+    },
+    {
+      "id": "u-yonsei",
+      "name": "연세대학교",
+      "category": "university",
+      "issuer": "총학생회 중앙운영위원회",
+      "type": "성명",
+      "region": "서울",
+      "date": "2026-12-12",
+      "summary": "탄핵소추에 반대한다고 명시하고, 국회가 대법원장에게 책임을 물어야 한다고 판단한 이유를 밝히라고 요구했다. 발의에서 의결까지 하루 남짓 걸린 절차가 충분히 숙고된 것인지 물었다.",
+      "quote": "표의 숫자는 의결을 성립시킬 수는 있어도, 그 의결을 납득시키지는 못한다.",
+      "source": {
+        "outlet": "헤럴드경제",
+        "title": "“법치가 무너져도 침묵할건가”…청년들의 분노, 대자보로 분출됐다",
+        "date": "2026-12-14",
+        "url": "https://biz.heraldcorp.com/article/10968697"
+      }
+    },
+    {
+      "id": "u-korea",
+      "name": "고려대학교",
+      "category": "university",
+      "issuer": "총학생회 중앙비상대책위원회",
+      "type": "성명",
+      "region": "서울",
+      "date": "2026-12-11",
+      "summary": "국회가 탄핵소추에 따르는 무게에 걸맞은 신중함과 절제를 보여주지 못한 채 의결에 이르렀다고 규탄했다. 의결만으로 직무가 정지되는 만큼 국민 대다수가 납득할 근거를 제시했어야 한다고 비판했다.",
+      "quote": "국민의 총의는 탄핵소추안 어디에 있는가.",
+      "source": {
+        "outlet": "뉴스핌",
+        "title": "‘조희대 탄핵 반대’ 시국선언 ‘확산’…대학생, 길거리 집회·시위 나서나",
+        "date": "2026-12-14",
+        "url": "https://newspim.com/news/view/20261214000987"
+      }
+    },
+    {
+      "id": "u-cau",
+      "name": "중앙대학교",
+      "category": "university",
+      "issuer": "‘대법원장 탄핵소추를 규탄하는 중앙대학교 학생 일동’",
+      "type": "성명",
+      "region": "서울",
+      "date": "2026-12-11",
+      "summary": "학생 일동 명의 성명을 내고 국회에 탄핵소추의 구체적 근거를 밝히라고 요구했다. 이재명 대통령의 모교에서 나온 비판 성명으로 보도됐다.",
+      "source": {
+        "outlet": "조선일보",
+        "title": "고교생들도 동참했다... ‘탄핵 반대’ 시국선언 확산",
+        "date": "2026-12-12",
+        "url": "https://www.chosun.com/politics/politics_general/2026/12/12/XRVO6QQRPBA2RCH4A4QSKI4DFI/"
+      }
+    },
+    {
+      "id": "u-hanyang",
+      "name": "한양대학교",
+      "category": "university",
+      "issuer": "정책과학대학 학생회(12.10) → 총학생회(12.11)",
+      "type": "시국선언",
+      "region": "서울",
+      "date": "2026-12-10",
+      "summary": "10일 밤 정책과학대학 학생회가 전국 대학 중 가장 먼저 성명을 냈고, 총학생회가 11일 뒤를 이었다. 헌법재판소가 일관되게 밝혀온 탄핵 요건에 비추어 파면을 정당화할 만한 위반이 있었는지를 물었다.",
+      "quote": "조 대법원장이 파면돼야 할 만큼 중대하게 헌법·법률을 위반했는가.",
+      "source": {
+        "outlet": "조선일보",
+        "title": "고교생들도 동참했다... ‘탄핵 반대’ 시국선언 확산",
+        "date": "2026-12-12",
+        "url": "https://www.chosun.com/politics/politics_general/2026/12/12/XRVO6QQRPBA2RCH4A4QSKI4DFI/"
+      }
+    },
+    {
+      "id": "u-skk",
+      "name": "성균관대학교",
+      "category": "university",
+      "issuer": "총학생회 연석중앙운영위원회",
+      "type": "성명",
+      "region": "서울",
+      "date": null,
+      "summary": "조 대법원장의 12·3 비상계엄 대응을 이미 두 차례 특검 수사에서 형사책임을 묻지 않은 사안으로 정리됐다며, 이를 탄핵소추 사유로 삼은 데 의문을 제기했다. 교내에는 「이것이 진짜 민주주의인가」 제목의 대자보도 게시됐다.",
+      "source": {
+        "outlet": "파이낸셜뉴스",
+        "title": "‘조희대 탄핵’ 대학가 시국선언 뜯어보니…국회 숙의 부족·사법부 독립 훼손 우려",
+        "date": "2026-12-14",
+        "url": "https://www.fnnews.com/news/202612141403261423"
+      }
+    },
+    {
+      "id": "u-khu",
+      "name": "경희대학교",
+      "category": "university",
+      "issuer": "서울·국제캠퍼스 연석중앙운영위원회",
+      "type": "성명",
+      "region": "서울",
+      "date": null,
+      "summary": "정치권의 기대와 다른 판결을 내린 법관의 자리가 위태로워지면 법관이 법과 양심보다 정치권의 눈치와 거취를 먼저 살피게 된다고 우려했다.",
+      "source": {
+        "outlet": "파이낸셜뉴스",
+        "title": "‘조희대 탄핵’ 대학가 시국선언 뜯어보니…국회 숙의 부족·사법부 독립 훼손 우려",
+        "date": "2026-12-14",
+        "url": "https://www.fnnews.com/news/202612141403261423"
+      }
+    },
+    {
+      "id": "u-hongik",
+      "name": "홍익대학교",
+      "category": "university",
+      "issuer": "서울캠퍼스 총학생회",
+      "type": "성명",
+      "region": "서울",
+      "date": null,
+      "summary": "탄핵 반대와 함께 조 대법원장에게도 사법부의 독립성·정치적 중립성·국민의 신뢰를 지키기 위한 책임을 다했는지 답하라고 요구했다. 사법부 수장의 책임을 함께 물은 드문 사례다.",
+      "source": {
+        "outlet": "파이낸셜뉴스",
+        "title": "‘조희대 탄핵’ 대학가 시국선언 뜯어보니…국회 숙의 부족·사법부 독립 훼손 우려",
+        "date": "2026-12-14",
+        "url": "https://www.fnnews.com/news/202612141403261423"
+      }
+    },
+    {
+      "id": "u-sejong",
+      "name": "세종대학교",
+      "category": "university",
+      "issuer": "중앙운영위원회",
+      "type": "성명",
+      "region": "서울",
+      "date": null,
+      "summary": "탄핵의 인용이나 기각이라는 특정 결론을 요구하지 않는다고 밝히면서, 정치권의 압박이나 여론전으로부터 헌법재판소의 독립성을 보장해야 한다고 강조했다.",
+      "source": {
+        "outlet": "파이낸셜뉴스",
+        "title": "‘조희대 탄핵’ 대학가 시국선언 뜯어보니…국회 숙의 부족·사법부 독립 훼손 우려",
+        "date": "2026-12-14",
+        "url": "https://www.fnnews.com/news/202612141403261423"
+      }
+    },
+    {
+      "id": "u-kookmin",
+      "name": "국민대학교",
+      "category": "university",
+      "issuer": "학생 대표기구",
+      "type": "입장문",
+      "region": "서울",
+      "date": null,
+      "summary": "조 대법원장의 12·3 비상계엄 대응 미흡을 탄핵 사유로 삼은 데 대한 의문과 함께, 헌법재판소의 독립적 판단을 보장해야 한다는 취지의 입장문을 냈다.",
+      "source": {
+        "outlet": "파이낸셜뉴스",
+        "title": "‘조희대 탄핵’ 대학가 시국선언 뜯어보니…국회 숙의 부족·사법부 독립 훼손 우려",
+        "date": "2026-12-14",
+        "url": "https://www.fnnews.com/news/202612141403261423"
+      }
+    },
+    {
+      "id": "u-dongguk",
+      "name": "동국대학교",
+      "category": "university",
+      "issuer": "학생 대표기구",
+      "type": "입장문",
+      "region": "서울",
+      "date": null,
+      "summary": "국회의 탄핵소추 의결 경위와 사법부 독립 훼손 우려를 담은 입장문을 발표했다. 같은 대학 경주캠퍼스 비상대책위원회도 별도로 규탄 성명을 냈다.",
+      "source": {
+        "outlet": "파이낸셜뉴스",
+        "title": "‘조희대 탄핵’ 대학가 시국선언 뜯어보니…국회 숙의 부족·사법부 독립 훼손 우려",
+        "date": "2026-12-14",
+        "url": "https://www.fnnews.com/news/202612141403261423"
+      }
+    },
+    {
+      "id": "u-kwangwoon",
+      "name": "광운대학교",
+      "category": "university",
+      "issuer": "학생 대표기구",
+      "type": "입장문",
+      "region": "서울",
+      "date": null,
+      "summary": "국회의 탄핵소추 근거와 의결 경위에 대한 설명을 요구하고, 사법부 독립 침해 우려를 담은 입장문을 냈다.",
+      "source": {
+        "outlet": "파이낸셜뉴스",
+        "title": "‘조희대 탄핵’ 대학가 시국선언 뜯어보니…국회 숙의 부족·사법부 독립 훼손 우려",
+        "date": "2026-12-14",
+        "url": "https://www.fnnews.com/news/202612141403261423"
+      }
+    },
+    {
+      "id": "u-soongsil",
+      "name": "숭실대학교",
+      "category": "university",
+      "issuer": "학생 대표기구",
+      "type": "입장문",
+      "region": "서울",
+      "date": null,
+      "summary": "국회의 탄핵소추 근거와 의결 경위에 대한 설명을 요구하고, 사법부 독립 침해 우려를 담은 입장문을 냈다.",
+      "source": {
+        "outlet": "파이낸셜뉴스",
+        "title": "‘조희대 탄핵’ 대학가 시국선언 뜯어보니…국회 숙의 부족·사법부 독립 훼손 우려",
+        "date": "2026-12-14",
+        "url": "https://www.fnnews.com/news/202612141403261423"
+      }
+    },
+    {
+      "id": "u-hufs",
+      "name": "한국외국어대학교",
+      "category": "university",
+      "issuer": "학생 대표기구",
+      "type": "입장문",
+      "region": "서울",
+      "date": null,
+      "summary": "국회의 탄핵소추 근거와 의결 경위에 대한 설명을 요구하고, 사법부 독립 침해 우려를 담은 입장문을 냈다.",
+      "source": {
+        "outlet": "파이낸셜뉴스",
+        "title": "‘조희대 탄핵’ 대학가 시국선언 뜯어보니…국회 숙의 부족·사법부 독립 훼손 우려",
+        "date": "2026-12-14",
+        "url": "https://www.fnnews.com/news/202612141403261423"
+      }
+    },
+    {
+      "id": "u-uos",
+      "name": "서울시립대학교",
+      "category": "university",
+      "issuer": "학생 대표기구",
+      "type": "입장문",
+      "region": "서울",
+      "date": null,
+      "summary": "국회의 탄핵소추 근거와 의결 경위에 대한 설명을 요구하고, 사법부 독립 침해 우려를 담은 입장문을 냈다.",
+      "source": {
+        "outlet": "파이낸셜뉴스",
+        "title": "‘조희대 탄핵’ 대학가 시국선언 뜯어보니…국회 숙의 부족·사법부 독립 훼손 우려",
+        "date": "2026-12-14",
+        "url": "https://www.fnnews.com/news/202612141403261423"
+      }
+    },
+    {
+      "id": "u-smu",
+      "name": "상명대학교",
+      "category": "university",
+      "issuer": "학생 대표기구",
+      "type": "입장문",
+      "region": "서울",
+      "date": null,
+      "summary": "국회의 탄핵소추 근거와 의결 경위에 대한 설명을 요구하고, 사법부 독립 침해 우려를 담은 입장문을 냈다.",
+      "source": {
+        "outlet": "파이낸셜뉴스",
+        "title": "‘조희대 탄핵’ 대학가 시국선언 뜯어보니…국회 숙의 부족·사법부 독립 훼손 우려",
+        "date": "2026-12-14",
+        "url": "https://www.fnnews.com/news/202612141403261423"
+      }
+    },
+    {
+      "id": "u-seokyeong",
+      "name": "서경대학교",
+      "category": "university",
+      "issuer": "학생 대표기구",
+      "type": "입장문",
+      "region": "서울",
+      "date": null,
+      "summary": "국회의 탄핵소추 근거와 의결 경위에 대한 설명을 요구하고, 사법부 독립 침해 우려를 담은 입장문을 냈다.",
+      "source": {
+        "outlet": "파이낸셜뉴스",
+        "title": "‘조희대 탄핵’ 대학가 시국선언 뜯어보니…국회 숙의 부족·사법부 독립 훼손 우려",
+        "date": "2026-12-14",
+        "url": "https://www.fnnews.com/news/202612141403261423"
+      }
+    },
+    {
+      "id": "u-sahmyook",
+      "name": "삼육대학교",
+      "category": "university",
+      "issuer": "학생 대표기구",
+      "type": "입장문",
+      "region": "서울",
+      "date": null,
+      "summary": "국회의 탄핵소추 근거와 의결 경위에 대한 설명을 요구하고, 사법부 독립 침해 우려를 담은 입장문을 냈다.",
+      "source": {
+        "outlet": "파이낸셜뉴스",
+        "title": "‘조희대 탄핵’ 대학가 시국선언 뜯어보니…국회 숙의 부족·사법부 독립 훼손 우려",
+        "date": "2026-12-14",
+        "url": "https://www.fnnews.com/news/202612141403261423"
+      }
+    },
+    {
+      "id": "u-hansung",
+      "name": "한성대학교",
+      "category": "university",
+      "issuer": "학생 대표기구",
+      "type": "입장문",
+      "region": "서울",
+      "date": null,
+      "summary": "국회의 탄핵소추 근거와 의결 경위에 대한 설명을 요구하고, 사법부 독립 침해 우려를 담은 입장문을 냈다.",
+      "source": {
+        "outlet": "파이낸셜뉴스",
+        "title": "‘조희대 탄핵’ 대학가 시국선언 뜯어보니…국회 숙의 부족·사법부 독립 훼손 우려",
+        "date": "2026-12-14",
+        "url": "https://www.fnnews.com/news/202612141403261423"
+      }
+    },
+    {
+      "id": "u-myongji",
+      "name": "명지대학교",
+      "category": "university",
+      "issuer": "학생 대표기구",
+      "type": "입장문",
+      "region": "경기",
+      "date": null,
+      "summary": "국회의 탄핵소추 근거와 의결 경위에 대한 설명을 요구하고, 사법부 독립 침해 우려를 담은 입장문을 냈다.",
+      "source": {
+        "outlet": "파이낸셜뉴스",
+        "title": "‘조희대 탄핵’ 대학가 시국선언 뜯어보니…국회 숙의 부족·사법부 독립 훼손 우려",
+        "date": "2026-12-14",
+        "url": "https://www.fnnews.com/news/202612141403261423"
+      }
+    },
+    {
+      "id": "u-dankook",
+      "name": "단국대학교",
+      "category": "university",
+      "issuer": "학생 시국선언",
+      "type": "시국선언",
+      "region": "경기",
+      "date": null,
+      "summary": "조희대 대법원장 탄핵소추를 비판하는 시국선언을 발표했다. 교내 시국선언 현장이 언론에 보도됐다.",
+      "source": {
+        "outlet": "조선일보",
+        "title": "고교생들도 동참했다... ‘탄핵 반대’ 시국선언 확산",
+        "date": "2026-12-12",
+        "url": "https://www.chosun.com/politics/politics_general/2026/12/12/XRVO6QQRPBA2RCH4A4QSKI4DFI/"
+      }
+    },
+    {
+      "id": "u-inha",
+      "name": "인하대학교",
+      "category": "university",
+      "issuer": "학내 소모임 ‘인하정신’ 등",
+      "type": "집회 예고",
+      "region": "인천",
+      "date": "2026-12-14",
+      "summary": "인천대 학생들과 함께 15일 오전 10시 인천시청 앞에서 대법원장 탄핵에 반대하는 연합 시국선언을 열고, 더불어민주당 인천시당까지 행진하겠다고 예고했다.",
+      "source": {
+        "outlet": "뉴스핌",
+        "title": "‘조희대 탄핵 반대’ 시국선언 ‘확산’…대학생, 길거리 집회·시위 나서나",
+        "date": "2026-12-14",
+        "url": "https://newspim.com/news/view/20261214000987"
+      }
+    },
+    {
+      "id": "u-pusan",
+      "name": "부산대학교",
+      "category": "university",
+      "issuer": "총학생회 중앙운영위원회",
+      "type": "시국선언",
+      "region": "부산",
+      "date": "2026-12-12",
+      "summary": "「진리와 자유의 이름으로 헌법과 삼권분립의 수호를 촉구한다」 제목의 시국선언을 내고, 모든 국가기관이 위임받은 권한의 무게를 되새기라고 요구했다. 사법부 독립이 흔들릴 때 피해는 공정한 재판을 받아야 할 국민에게 돌아간다고 강조했다.",
+      "source": {
+        "outlet": "한겨레",
+        "title": "헌정 첫 대법원장 탄핵에 영남권 대학가 곳곳 시국선언",
+        "date": "2026-12-13",
+        "url": "https://www.hani.co.kr/arti/area/yeongnam/1291763.html"
+      }
+    },
+    {
+      "id": "u-donga",
+      "name": "동아대학교",
+      "category": "university",
+      "issuer": "총학생회",
+      "type": "시국선언",
+      "region": "부산",
+      "date": "2026-12-11",
+      "summary": "부산에서 가장 먼저 시국선언문을 냈다. 탄핵소추권의 무게를 가벼이 여긴 범여권의 행위를 규탄하고, 사법행정 차질과 재판 지연으로 국민이 피해를 볼 수 있다고 우려했다.",
+      "source": {
+        "outlet": "부산일보",
+        "title": "부산 대학가 시국 선언 ‘범여권 탄핵소추권 가벼이 여겨’",
+        "date": "2026-12-13",
+        "url": "https://news20.busan.com/view/busan/view.php?code=2026121318235451238"
+      }
+    },
+    {
+      "id": "u-pukyong",
+      "name": "국립부경대학교",
+      "category": "university",
+      "issuer": "총학생회·중앙운영위원회",
+      "type": "시국선언",
+      "region": "부산",
+      "date": "2026-12-11",
+      "summary": "탄핵소추권은 헌정질서를 수호하기 위해 부여된 권한이지 특정 정치적 목적을 실현하기 위한 수단이 아니라고 비판했다. 사법부 독립이 책임 면제의 근거가 될 수 없는 동시에, 국회의 견제 권한도 다른 헌법기관을 지배하는 수단이 되어서는 안 된다고 밝혔다.",
+      "source": {
+        "outlet": "문화일보",
+        "title": "동아대서 부산대까지…‘대법원장 탄핵’ 부산 10개 대학서 잇단 시국선언",
+        "date": "2026-12-13",
+        "url": "https://www.munhwa.com/article/11638306"
+      }
+    },
+    {
+      "id": "u-kmaritime",
+      "name": "국립한국해양대학교",
+      "category": "university",
+      "issuer": "총학생회",
+      "type": "시국선언",
+      "region": "부산",
+      "date": "2026-12-11",
+      "summary": "탄핵소추안에 찬성한 국회의원 169명에게 탄핵이 불가피하다고 판단한 근거를 물으며, 헌법재판소의 독립적이고 공정한 판단을 촉구했다.",
+      "source": {
+        "outlet": "문화일보",
+        "title": "동아대서 부산대까지…‘대법원장 탄핵’ 부산 10개 대학서 잇단 시국선언",
+        "date": "2026-12-13",
+        "url": "https://www.munhwa.com/article/11638306"
+      }
+    },
+    {
+      "id": "u-ks",
+      "name": "경성대학교",
+      "category": "university",
+      "issuer": "총학생회",
+      "type": "시국선언",
+      "region": "부산",
+      "date": "2026-12-11",
+      "summary": "부산 지역 10개 대학 총학생회가 잇따라 시국선언문을 발표하는 흐름에 함께했다. 사법부 독립과 삼권분립 수호를 촉구했다.",
+      "source": {
+        "outlet": "부산일보",
+        "title": "부산 대학가 시국 선언 ‘범여권 탄핵소추권 가벼이 여겨’",
+        "date": "2026-12-13",
+        "url": "https://news20.busan.com/view/busan/view.php?code=2026121318235451238"
+      }
+    },
+    {
+      "id": "u-deu",
+      "name": "동의대학교",
+      "category": "university",
+      "issuer": "총학생회",
+      "type": "시국선언",
+      "region": "부산",
+      "date": "2026-12-11",
+      "summary": "부산 지역 10개 대학 총학생회가 잇따라 시국선언문을 발표하는 흐름에 함께했다. 사법부 독립과 삼권분립 수호를 촉구했다.",
+      "source": {
+        "outlet": "부산일보",
+        "title": "부산 대학가 시국 선언 ‘범여권 탄핵소추권 가벼이 여겨’",
+        "date": "2026-12-13",
+        "url": "https://news20.busan.com/view/busan/view.php?code=2026121318235451238"
+      }
+    },
+    {
+      "id": "u-tu",
+      "name": "동명대학교",
+      "category": "university",
+      "issuer": "총학생회",
+      "type": "시국선언",
+      "region": "부산",
+      "date": "2026-12-11",
+      "summary": "부산 지역 10개 대학 총학생회가 잇따라 시국선언문을 발표하는 흐름에 함께했다. 사법부 독립과 삼권분립 수호를 촉구했다.",
+      "source": {
+        "outlet": "부산일보",
+        "title": "부산 대학가 시국 선언 ‘범여권 탄핵소추권 가벼이 여겨’",
+        "date": "2026-12-13",
+        "url": "https://news20.busan.com/view/busan/view.php?code=2026121318235451238"
+      }
+    },
+    {
+      "id": "u-silla",
+      "name": "신라대학교",
+      "category": "university",
+      "issuer": "총학생회",
+      "type": "시국선언",
+      "region": "부산",
+      "date": "2026-12-11",
+      "summary": "부산 지역 10개 대학 총학생회가 잇따라 시국선언문을 발표하는 흐름에 함께했다. 사법부 독립과 삼권분립 수호를 촉구했다.",
+      "source": {
+        "outlet": "부산일보",
+        "title": "부산 대학가 시국 선언 ‘범여권 탄핵소추권 가벼이 여겨’",
+        "date": "2026-12-13",
+        "url": "https://news20.busan.com/view/busan/view.php?code=2026121318235451238"
+      }
+    },
+    {
+      "id": "u-kosin",
+      "name": "고신대학교",
+      "category": "university",
+      "issuer": "총학생회",
+      "type": "시국선언",
+      "region": "부산",
+      "date": "2026-12-11",
+      "summary": "부산 지역 10개 대학 총학생회가 잇따라 시국선언문을 발표하는 흐름에 함께했다. 사법부 독립과 삼권분립 수호를 촉구했다.",
+      "source": {
+        "outlet": "부산일보",
+        "title": "부산 대학가 시국 선언 ‘범여권 탄핵소추권 가벼이 여겨’",
+        "date": "2026-12-13",
+        "url": "https://news20.busan.com/view/busan/view.php?code=2026121318235451238"
+      }
+    },
+    {
+      "id": "u-dsu",
+      "name": "동서대학교",
+      "category": "university",
+      "issuer": "총학생회",
+      "type": "시국선언",
+      "region": "부산",
+      "date": "2026-12-11",
+      "summary": "부산 지역 10개 대학 총학생회가 잇따라 시국선언문을 발표하는 흐름에 함께했다. 사법부 독립과 삼권분립 수호를 촉구했다.",
+      "source": {
+        "outlet": "부산일보",
+        "title": "부산 대학가 시국 선언 ‘범여권 탄핵소추권 가벼이 여겨’",
+        "date": "2026-12-13",
+        "url": "https://news20.busan.com/view/busan/view.php?code=2026121318235451238"
+      }
+    },
+    {
+      "id": "u-knu",
+      "name": "경북대학교",
+      "category": "university",
+      "issuer": "총학생회",
+      "type": "성명",
+      "region": "대구",
+      "date": "2026-12-11",
+      "summary": "탄핵 외에 대법원장을 견제할 실효적 수단이 없다는 주장에 대해, 견제 수단의 부재가 탄핵의 당위성을 담보하지는 않는다고 반박했다. 탄핵심판 청구를 기각해 사법부 수장의 직무 공백을 해소하라고 촉구했다.",
+      "source": {
+        "outlet": "한겨레",
+        "title": "헌정 첫 대법원장 탄핵에 영남권 대학가 곳곳 시국선언",
+        "date": "2026-12-13",
+        "url": "https://www.hani.co.kr/arti/area/yeongnam/1291763.html"
+      }
+    },
+    {
+      "id": "u-keimyung",
+      "name": "계명대학교",
+      "category": "university",
+      "issuer": "총학생회",
+      "type": "성명",
+      "region": "대구",
+      "date": "2026-12-13",
+      "summary": "입법부가 헌정 수호를 위한 최후의 견제 수단이라는 탄핵의 본분을 망각한 채 다수 의석을 앞세워 정치적 압박의 도구로 전락시켰다고 비판했다. 헌법재판소에 정치적 외압에 흔들리지 말고 공정한 판단을 내리라고 촉구했다.",
+      "source": {
+        "outlet": "한겨레",
+        "title": "헌정 첫 대법원장 탄핵에 영남권 대학가 곳곳 시국선언",
+        "date": "2026-12-13",
+        "url": "https://www.hani.co.kr/arti/area/yeongnam/1291763.html"
+      }
+    },
+    {
+      "id": "u-dcatholic",
+      "name": "대구가톨릭대학교",
+      "category": "university",
+      "issuer": "총학생회",
+      "type": "시국선언",
+      "region": "대구",
+      "date": null,
+      "summary": "대구경북 지역 대학 총학생회와 학생 개인 명의 시국선언이 잇따르는 가운데 함께 입장을 냈다.",
+      "source": {
+        "outlet": "매일신문",
+        "title": "[대법원장 탄핵 소추] 대학생부터 교수·변호사·중학생까지 시국선언 확산",
+        "date": "2026-12-14",
+        "url": "https://www.imaeil.com/page/view/2026121416552115575"
+      }
+    },
+    {
+      "id": "u-dhc",
+      "name": "대구보건대학교",
+      "category": "university",
+      "issuer": "총학생회",
+      "type": "성명",
+      "region": "대구",
+      "date": "2026-12-13",
+      "summary": "견제는 지배가 되어서는 안 되며 다수는 정당성의 전부가 될 수 없다며, 사법부의 독립성을 위협하는 정치적 압박에 단호히 반대한다고 밝혔다.",
+      "source": {
+        "outlet": "한겨레",
+        "title": "헌정 첫 대법원장 탄핵에 영남권 대학가 곳곳 시국선언",
+        "date": "2026-12-13",
+        "url": "https://www.hani.co.kr/arti/area/yeongnam/1291763.html"
+      }
+    },
+    {
+      "id": "u-yeungnam",
+      "name": "영남대학교",
+      "category": "university",
+      "issuer": "총학생회",
+      "type": "시국선언·집회",
+      "region": "경북",
+      "date": "2026-12-15",
+      "summary": "삼권분립과 사법부 독립은 특정 정당이나 진영의 이해관계에 따라 흔들려선 안 되는 헌법적 원칙이라고 밝히고, 15일 오후 6시 영남대역 4번 출구 앞에서 대학생 공동집회를 열겠다고 예고했다.",
+      "source": {
+        "outlet": "뉴스핌",
+        "title": "‘조희대 탄핵 반대’ 시국선언 ‘확산’…대학생, 길거리 집회·시위 나서나",
+        "date": "2026-12-14",
+        "url": "https://newspim.com/news/view/20261214000987"
+      }
+    },
+    {
+      "id": "u-handong",
+      "name": "한동대학교",
+      "category": "university",
+      "issuer": "총학생회",
+      "type": "시국선언",
+      "region": "경북",
+      "date": null,
+      "summary": "대구경북 지역 대학 총학생회와 학생 개인 명의 시국선언이 잇따르는 가운데 함께 입장을 냈다.",
+      "source": {
+        "outlet": "매일신문",
+        "title": "[대법원장 탄핵 소추] 대학생부터 교수·변호사·중학생까지 시국선언 확산",
+        "date": "2026-12-14",
+        "url": "https://www.imaeil.com/page/view/2026121416552115575"
+      }
+    },
+    {
+      "id": "u-kumoh",
+      "name": "국립금오공과대학교",
+      "category": "university",
+      "issuer": "총학생회 (구미 4개 대학 공동)",
+      "type": "시국선언",
+      "region": "경북",
+      "date": "2026-12-14",
+      "summary": "경운대·한국폴리텍대 구미캠퍼스·구미대와 함께 구미역 광장에서 공동 시국선언을 발표했다. 삼권분립 준수, 탄핵소추 과정의 충분한 숙의와 절차적 정당성 확보, 헌법재판소의 독립적 심판을 촉구했다.",
+      "source": {
+        "outlet": "매일신문",
+        "title": "[대법원장 탄핵 소추] 대학생부터 교수·변호사·중학생까지 시국선언 확산",
+        "date": "2026-12-14",
+        "url": "https://www.imaeil.com/page/view/2026121416552115575"
+      }
+    },
+    {
+      "id": "u-kyungwoon",
+      "name": "경운대학교",
+      "category": "university",
+      "issuer": "총학생회 (구미 4개 대학 공동)",
+      "type": "시국선언",
+      "region": "경북",
+      "date": "2026-12-14",
+      "summary": "구미역 광장에서 열린 공동 시국선언에 참여해 헌법 원칙에 근거한 탄핵 절차와 사법부 독립을 촉구했다.",
+      "source": {
+        "outlet": "매일신문",
+        "title": "[대법원장 탄핵 소추] 대학생부터 교수·변호사·중학생까지 시국선언 확산",
+        "date": "2026-12-14",
+        "url": "https://www.imaeil.com/page/view/2026121416552115575"
+      }
+    },
+    {
+      "id": "u-gumi",
+      "name": "구미대학교",
+      "category": "university",
+      "issuer": "총학생회 (구미 4개 대학 공동)",
+      "type": "시국선언",
+      "region": "경북",
+      "date": "2026-12-14",
+      "summary": "구미역 광장에서 열린 공동 시국선언에 참여해 헌법 원칙에 근거한 탄핵 절차와 사법부 독립을 촉구했다.",
+      "source": {
+        "outlet": "매일신문",
+        "title": "[대법원장 탄핵 소추] 대학생부터 교수·변호사·중학생까지 시국선언 확산",
+        "date": "2026-12-14",
+        "url": "https://www.imaeil.com/page/view/2026121416552115575"
+      }
+    },
+    {
+      "id": "u-polytech",
+      "name": "한국폴리텍대학 구미캠퍼스",
+      "category": "university",
+      "issuer": "총학생회 (구미 4개 대학 공동)",
+      "type": "시국선언",
+      "region": "경북",
+      "date": "2026-12-14",
+      "summary": "구미역 광장에서 열린 공동 시국선언에 참여해 헌법 원칙에 근거한 탄핵 절차와 사법부 독립을 촉구했다.",
+      "source": {
+        "outlet": "매일신문",
+        "title": "[대법원장 탄핵 소추] 대학생부터 교수·변호사·중학생까지 시국선언 확산",
+        "date": "2026-12-14",
+        "url": "https://www.imaeil.com/page/view/2026121416552115575"
+      }
+    },
+    {
+      "id": "u-dongguk-gj",
+      "name": "동국대학교 경주캠퍼스",
+      "category": "university",
+      "issuer": "비상대책위원회 운영위",
+      "type": "성명",
+      "region": "경북",
+      "date": "2026-12-13",
+      "summary": "탄핵소추 사유로 제시한 여섯 항목이 대법원장을 탄핵할 만큼 중대한 사안인지 다시 생각해야 한다며, 사유 검토가 우선이었는지 다수 의석을 앞세운 권한 행사가 우선이었는지 의문을 제기했다.",
+      "source": {
+        "outlet": "한겨레",
+        "title": "헌정 첫 대법원장 탄핵에 영남권 대학가 곳곳 시국선언",
+        "date": "2026-12-13",
+        "url": "https://www.hani.co.kr/arti/area/yeongnam/1291763.html"
+      }
+    },
+    {
+      "id": "u-jnu",
+      "name": "전남대학교",
+      "category": "university",
+      "issuer": "중앙운영위원회",
+      "type": "시국선언",
+      "region": "광주",
+      "date": "2026-12-11",
+      "summary": "5·18 민주화운동의 역사를 거론하며 충분한 공론화와 숙의 없이 탄핵소추를 강행한 국회를 규탄했다. 사법부의 판단이 정치적 이해관계에 따라 탄핵 위협을 받는다는 인식이 확산되면 사법부 전체의 독립성이 위축될 수밖에 없다고 우려했다.",
+      "source": {
+        "outlet": "파이낸셜뉴스",
+        "title": "‘조희대 탄핵’ 대학가 시국선언 뜯어보니…국회 숙의 부족·사법부 독립 훼손 우려",
+        "date": "2026-12-14",
+        "url": "https://www.fnnews.com/news/202612141403261423"
+      }
+    },
+    {
+      "id": "u-mokpo",
+      "name": "국립목포대학교",
+      "category": "university",
+      "issuer": "총학생회",
+      "type": "시국선언",
+      "region": "전남",
+      "date": null,
+      "summary": "대법원장이 어떤 법적 의무를 위반했고 그 위반이 파면을 요구할 만큼 중대한지를 국회가 명확히 밝혀야 한다고 지적했다.",
+      "source": {
+        "outlet": "중앙일보",
+        "title": "100개 대학 총학서 시국선언…로스쿨생 1000여 명도 나섰다",
+        "date": "2026-12-13",
+        "url": "https://www.joongang.co.kr/article/25487200"
+      }
+    },
+    {
+      "id": "u-sunchon",
+      "name": "국립순천대학교",
+      "category": "university",
+      "issuer": "학생 대표기구",
+      "type": "시국선언",
+      "region": "전남",
+      "date": null,
+      "summary": "민주당의 전통적 지지 기반인 호남 지역 대학 8곳이 잇따라 탄핵소추를 비판하는 성명을 내는 흐름에 함께했다.",
+      "source": {
+        "outlet": "조선일보",
+        "title": "“계엄 반대” 외쳤던 대학생들 “탄핵 반대”…로스쿨도 25곳 공동 성명",
+        "date": "2026-12-14",
+        "url": "https://www.chosun.com/national/national_general/2026/12/14/H7EGU4D4EJHERL53DXEUT4VPSY/"
+      }
+    },
+    {
+      "id": "u-jbnu",
+      "name": "전북대학교",
+      "category": "university",
+      "issuer": "중앙운영위원회",
+      "type": "성명",
+      "region": "전북",
+      "date": "2026-12-11",
+      "summary": "민주주의를 수호하는 데 지역은 없으며 헌법적 가치를 수호하는 데 좌우는 없다며, 어떠한 정치적 명분도 다수의 힘도 헌법보다 앞설 수 없다고 밝혔다.",
+      "source": {
+        "outlet": "조선일보",
+        "title": "“계엄 반대” 외쳤던 대학생들 “탄핵 반대”…로스쿨도 25곳 공동 성명",
+        "date": "2026-12-14",
+        "url": "https://www.chosun.com/national/national_general/2026/12/14/H7EGU4D4EJHERL53DXEUT4VPSY/"
+      }
+    },
+    {
+      "id": "u-gunsan",
+      "name": "국립군산대학교",
+      "category": "university",
+      "issuer": "학생 대표기구",
+      "type": "시국선언",
+      "region": "전북",
+      "date": null,
+      "summary": "호남 지역 대학 8곳이 잇따라 탄핵소추를 비판하는 성명을 내는 흐름에 함께했다.",
+      "source": {
+        "outlet": "조선일보",
+        "title": "“계엄 반대” 외쳤던 대학생들 “탄핵 반대”…로스쿨도 25곳 공동 성명",
+        "date": "2026-12-14",
+        "url": "https://www.chosun.com/national/national_general/2026/12/14/H7EGU4D4EJHERL53DXEUT4VPSY/"
+      }
+    },
+    {
+      "id": "u-wonkwang",
+      "name": "원광대학교",
+      "category": "university",
+      "issuer": "학생 대표기구",
+      "type": "시국선언",
+      "region": "전북",
+      "date": null,
+      "summary": "호남 지역 대학 8곳이 잇따라 탄핵소추를 비판하는 성명을 내는 흐름에 함께했다.",
+      "source": {
+        "outlet": "조선일보",
+        "title": "“계엄 반대” 외쳤던 대학생들 “탄핵 반대”…로스쿨도 25곳 공동 성명",
+        "date": "2026-12-14",
+        "url": "https://www.chosun.com/national/national_general/2026/12/14/H7EGU4D4EJHERL53DXEUT4VPSY/"
+      }
+    },
+    {
+      "id": "u-jj",
+      "name": "전주대학교",
+      "category": "university",
+      "issuer": "학생 대표기구",
+      "type": "시국선언",
+      "region": "전북",
+      "date": null,
+      "summary": "호남 지역 대학 8곳이 잇따라 탄핵소추를 비판하는 성명을 내는 흐름에 함께했다.",
+      "source": {
+        "outlet": "조선일보",
+        "title": "“계엄 반대” 외쳤던 대학생들 “탄핵 반대”…로스쿨도 25곳 공동 성명",
+        "date": "2026-12-14",
+        "url": "https://www.chosun.com/national/national_general/2026/12/14/H7EGU4D4EJHERL53DXEUT4VPSY/"
+      }
+    },
+    {
+      "id": "u-yewon",
+      "name": "예원예술대학교",
+      "category": "university",
+      "issuer": "학생 대표기구",
+      "type": "시국선언",
+      "region": "전북",
+      "date": null,
+      "summary": "호남 지역 대학 8곳이 잇따라 탄핵소추를 비판하는 성명을 내는 흐름에 함께했다.",
+      "source": {
+        "outlet": "조선일보",
+        "title": "“계엄 반대” 외쳤던 대학생들 “탄핵 반대”…로스쿨도 25곳 공동 성명",
+        "date": "2026-12-14",
+        "url": "https://www.chosun.com/national/national_general/2026/12/14/H7EGU4D4EJHERL53DXEUT4VPSY/"
+      }
+    },
+    {
+      "id": "u-cnu",
+      "name": "충남대학교",
+      "category": "university",
+      "issuer": "총학생회 (충북대와 공동)",
+      "type": "시국선언",
+      "region": "대전",
+      "date": "2026-12-11",
+      "summary": "충북대와 공동 시국선언문을 내고 「헌정사상 최초 대법원장 탄핵소추에 부쳐 우리는 묻는다, 다음은 누구인가」라고 물었다. 정당의 편도 진영의 편도 아닌 헌법의 편에 선다고 밝혔다.",
+      "source": {
+        "outlet": "중앙일보",
+        "title": "100개 대학 총학서 시국선언…로스쿨생 1000여 명도 나섰다",
+        "date": "2026-12-13",
+        "url": "https://www.joongang.co.kr/article/25487200"
+      }
+    },
+    {
+      "id": "u-cbnu",
+      "name": "충북대학교",
+      "category": "university",
+      "issuer": "총학생회 (충남대와 공동)",
+      "type": "시국선언",
+      "region": "충북",
+      "date": "2026-12-11",
+      "summary": "충남대와 공동 시국선언문을 내고 삼권분립이 다시 숨 쉬는 그날까지 침묵하지 않겠다고 밝혔다.",
+      "source": {
+        "outlet": "뉴시스",
+        "title": "曺 탄핵에 ‘시국선언 지도’까지 등장…전국 87개 대학 참여",
+        "date": "2026-12-13",
+        "url": "https://www.newsis.com/view/NISX20261213_0003906753"
+      }
+    },
+    {
+      "id": "u-kangwon",
+      "name": "강원대학교",
+      "category": "university",
+      "issuer": "학생 대표기구 (입장문 4건)",
+      "type": "입장문",
+      "region": "강원",
+      "date": null,
+      "summary": "학생 대표기구 명의로 4건의 입장문을 내고 국회의 탄핵소추 근거 설명과 사법부 독립 우려를 제기했다.",
+      "source": {
+        "outlet": "파이낸셜뉴스",
+        "title": "‘조희대 탄핵’ 대학가 시국선언 뜯어보니…국회 숙의 부족·사법부 독립 훼손 우려",
+        "date": "2026-12-14",
+        "url": "https://www.fnnews.com/news/202612141403261423"
+      }
+    },
+    {
+      "id": "u-gnu",
+      "name": "경상국립대학교",
+      "category": "university",
+      "issuer": "총학생회",
+      "type": "성명",
+      "region": "경남",
+      "date": "2026-12-13",
+      "summary": "한쪽은 견제라는 이름으로 사법부 길들이기를 정당화하고 다른 쪽은 이를 정략적 공세의 방패로 삼는다고 비판하며, 정치권에 진영 대결을 중단하고 헌법의 기본 이념을 지키라고 촉구했다. 사법권력의 폐쇄성과 오만도 성찰하라고 요구했다.",
+      "source": {
+        "outlet": "한겨레",
+        "title": "헌정 첫 대법원장 탄핵에 영남권 대학가 곳곳 시국선언",
+        "date": "2026-12-13",
+        "url": "https://www.hani.co.kr/arti/area/yeongnam/1291763.html"
+      }
+    },
+    {
+      "id": "u-unist",
+      "name": "UNIST",
+      "category": "university",
+      "issuer": "학생 명의 시국선언",
+      "type": "시국선언",
+      "region": "울산",
+      "date": null,
+      "summary": "울산 지역에서 확인된 시국선언으로, 국회의 탄핵소추 과정과 사법부 독립 훼손 우려를 담았다.",
+      "source": {
+        "outlet": "뉴시스",
+        "title": "曺 탄핵에 ‘시국선언 지도’까지 등장…전국 87개 대학 참여",
+        "date": "2026-12-13",
+        "url": "https://www.newsis.com/view/NISX20261213_0003906753"
+      }
+    },
+    {
+      "id": "u-jeju",
+      "name": "제주대학교",
+      "category": "university",
+      "issuer": "학생 대표기구",
+      "type": "입장문",
+      "region": "제주",
+      "date": null,
+      "summary": "국회의 탄핵소추 근거와 의결 경위에 대한 설명을 요구하고 사법부 독립 우려를 담은 입장문을 냈다.",
+      "source": {
+        "outlet": "파이낸셜뉴스",
+        "title": "‘조희대 탄핵’ 대학가 시국선언 뜯어보니…국회 숙의 부족·사법부 독립 훼손 우려",
+        "date": "2026-12-14",
+        "url": "https://www.fnnews.com/news/202612141403261423"
+      }
+    },
+    {
+      "id": "u-forum",
+      "name": "한국대학총학생회공동포럼",
+      "category": "university",
+      "issuer": "16개 대학 총학생회 모임",
+      "type": "공동행동",
+      "region": "전국",
+      "date": "2026-12-13",
+      "summary": "「민주 헌정질서 수호를 위한 전국 대학 총학생회 공동행동(가칭)」에 참여할 대학 단위를 모집하기 시작했다. 15일 인하대·인천대(인천시청), 영남대(영남대역) 등에서 열리는 장외 집회와 연계될 것으로 보인다.",
+      "source": {
+        "outlet": "뉴스핌",
+        "title": "‘조희대 탄핵 반대’ 시국선언 ‘확산’…대학생, 길거리 집회·시위 나서나",
+        "date": "2026-12-14",
+        "url": "https://newspim.com/news/view/20261214000987"
+      }
+    },
+    {
+      "id": "s-dgshs",
+      "name": "대구과학고등학교",
+      "category": "school",
+      "issuer": "총학생회 SNS 계정 게시",
+      "type": "시국선언",
+      "region": "대구",
+      "date": "2026-12-11",
+      "summary": "「황금벌의 솔개들아 침묵하지 말라」 제목의 시국선언문이 총학생회 SNS에 올라 고등학교 단위 첫 사례로 보도됐다. 다만 대구시교육청은 총학생회 차원의 논의·의결을 거친 글이 아니라고 밝혀 논란이 됐다.",
+      "note": "발표 주체와 절차에 논란이 있어 참고용으로만 수록",
+      "source": {
+        "outlet": "한겨레",
+        "title": "대구과학고서 ‘조희대 탄핵 비판’ 시국선언문…교육청 “학생회 의결은 아닌 듯”",
+        "date": "2026-12-12",
+        "url": "https://www.hani.co.kr/arti/society/society_general/1291714.html"
+      }
+    },
+    {
+      "id": "s-bundang",
+      "name": "분당중앙고등학교",
+      "category": "school",
+      "issuer": "1학년 학생 일동",
+      "type": "시국선언",
+      "region": "경기",
+      "date": "2026-12-11",
+      "summary": "「역사의 변곡점에서 호헌의 무게를 지게 된 모두에게」 제목의 시국선언문을 냈다. 원내 다수 세력의 탄핵소추권 남용 중단, 사법부 독립 보장, 헌법재판소의 공정한 심판을 요구했다.",
+      "quote": "다수결이라는 이름 아래 민주주의의 핵심인 견제와 균형의 질서가 무너지고 있다.",
+      "source": {
+        "outlet": "조선일보",
+        "title": "대학가 이어 고교생도 ‘대법원장 탄핵 반대’ 시국선언",
+        "date": "2026-12-13",
+        "url": "https://www.chosun.com/national/education/2026/12/13/BTTSBWDAOFGF5D2PMF5OZEDOUQ/"
+      }
+    },
+    {
+      "id": "s-gongju",
+      "name": "공주고등학교",
+      "category": "school",
+      "issuer": "재학생·졸업생 92명",
+      "type": "시국선언",
+      "region": "충남",
+      "date": "2026-12-13",
+      "summary": "선배들의 항일운동과 1960년 부정선거 규탄 시위 역사를 언급하며 「우리 차례가 왔을 때 아무 말도 하지 않는다면 그 이야기를 자랑할 자격이 없다」고 밝혔다.",
+      "source": {
+        "outlet": "헤럴드경제",
+        "title": "“법치가 무너져도 침묵할건가”…청년들의 분노, 대자보로 분출됐다",
+        "date": "2026-12-14",
+        "url": "https://biz.heraldcorp.com/article/10968697"
+      }
+    },
+    {
+      "id": "s-cheongok",
+      "name": "청옥중학교 (평택)",
+      "category": "school",
+      "issuer": "학생 21명",
+      "type": "시국선언",
+      "region": "경기",
+      "date": "2026-12-11",
+      "summary": "「자유는 반항의 포상이다」 제목의 시국선언문을 내고 대법원장 탄핵소추의 부당성을 주장하며 사법부 독립과 삼권분립 보장을 촉구했다.",
+      "source": {
+        "outlet": "파이낸셜뉴스",
+        "title": "“대한민국 위해 분노” 중학생까지 시국선언... ‘탄핵 반대’ 일파만파",
+        "date": "2026-12-14",
+        "url": "https://www.fnnews.com/news/202612141600198288"
+      }
+    },
+    {
+      "id": "s-shinyeon",
+      "name": "신연중학교 (서울 서대문)",
+      "category": "school",
+      "issuer": "재학생 64명",
+      "type": "대자보",
+      "region": "서울",
+      "date": "2026-12-14",
+      "summary": "「침묵하는 지성이 아닌 행동하는 양심」 제목의 대자보를 게시하고, 헌법 제103조를 인용해 국회가 제시한 6가지 소추 사유가 대법원장을 파면할 만큼 중대한 위법인지 물었다.",
+      "source": {
+        "outlet": "파이낸셜뉴스",
+        "title": "“대한민국 위해 분노” 중학생까지 시국선언... ‘탄핵 반대’ 일파만파",
+        "date": "2026-12-14",
+        "url": "https://www.fnnews.com/news/202612141600198288"
+      }
+    },
+    {
+      "id": "l-judges-rep",
+      "name": "전국법관대표회의",
+      "category": "legal",
+      "issuer": "전국 법관대표회의 (정기회의)",
+      "type": "공동 입장",
+      "region": "전국",
+      "date": "2026-11-30",
+      "summary": "참석 법관 110명 중 찬성 91명·반대 14명·기권 5명으로 「사법권과 법관의 재판 독립을 뿌리째 흔드는 부당한 탄핵 등 정치적 시도에 반대한다」는 입장을 채택했다. 현직 법관들이 집단 입장을 내는 것은 이례적이다.",
+      "source": {
+        "outlet": "중앙일보",
+        "title": "[사설] 반헌법적 대법원장 탄핵 추진, 이젠 멈춰야 한다",
+        "date": "2026-12-04",
+        "url": "https://www.joongang.co.kr/article/25484803"
+      }
+    },
+    {
+      "id": "l-court-heads",
+      "name": "전국법원장회의",
+      "category": "legal",
+      "issuer": "전국 법원장 46명",
+      "type": "공동 입장",
+      "region": "전국",
+      "date": "2026-12-04",
+      "summary": "법원장 46명이 4시간 넘게 탄핵 문제를 논의한 뒤 「재판의 독립을 심대하게 침해하는 부당한 탄핵 등 정치적 시도에 단호히 반대한다」는 입장을 냈다. 재판을 이유로 사법 독립을 위협하는 행위는 헌법질서 아래 결코 용인될 수 없다고 밝혔다.",
+      "source": {
+        "outlet": "한국경제",
+        "title": "[사설] 법원장들도 “부당한 탄핵 반대”…귀닫은 與, 무리수 멈춰야",
+        "date": "2026-12-06",
+        "url": "https://www.hankyung.com/article/2026120624411"
+      }
+    },
+    {
+      "id": "l-changwon",
+      "name": "창원지방법원 판사회의",
+      "category": "legal",
+      "issuer": "창원지법 판사회의",
+      "type": "판사회의",
+      "region": "경남",
+      "date": "2026-11-25",
+      "summary": "전국 각급 법원으로 탄핵 논의가 확산하는 출발점이 된 판사회의로, 부당한 탄핵에 반대하는 취지의 논의가 이뤄졌다.",
+      "source": {
+        "outlet": "중앙일보",
+        "title": "[사설] 반헌법적 대법원장 탄핵 추진, 이젠 멈춰야 한다",
+        "date": "2026-12-04",
+        "url": "https://www.joongang.co.kr/article/25484803"
+      }
+    },
+    {
+      "id": "l-seoul-central",
+      "name": "서울중앙지방법원 판사회의",
+      "category": "legal",
+      "issuer": "부장판사·단독판사 회의",
+      "type": "판사회의·성명",
+      "region": "서울",
+      "date": "2026-12-07",
+      "summary": "전국 최대 법원인 서울중앙지법에서 부장판사와 단독판사가 각각 회의를 열어 탄핵 문제를 논의할 것으로 예고됐고, 같은 주 단독판사들이 「부당한 탄핵을 포함한 정치적 시도」에 반대하는 성명을 냈다.",
+      "source": {
+        "outlet": "조선일보",
+        "title": "[사설] “죽었다 깨어나도 기각 못한다”던 탄핵안, 너절한 잡동사니뿐",
+        "date": "2026-12-09",
+        "url": "https://www.chosun.com/opinion/editorial/2026/12/09/UDNDYDLGLVF3RAOZZB4J2Q6RAU/"
+      }
+    },
+    {
+      "id": "l-daegu-court",
+      "name": "대구지방법원 판사회의",
+      "category": "legal",
+      "issuer": "대구지법 판사들",
+      "type": "판사회의",
+      "region": "대구",
+      "date": "2026-12-08",
+      "summary": "서울중앙지법과 함께 「사법권과 재판 독립을 뿌리째 흔드는 부당한 탄핵」이라고 반발한 판사회의로 보도됐다. 전국 20여 개 각급 법원에서 회의가 예정됐다.",
+      "source": {
+        "outlet": "조선일보",
+        "title": "[사설] “죽었다 깨어나도 기각 못한다”던 탄핵안, 너절한 잡동사니뿐",
+        "date": "2026-12-09",
+        "url": "https://www.chosun.com/opinion/editorial/2026/12/09/UDNDYDLGLVF3RAOZZB4J2Q6RAU/"
+      }
+    },
+    {
+      "id": "l-kba",
+      "name": "대한변호사협회",
+      "category": "legal",
+      "issuer": "대한변협",
+      "type": "성명",
+      "region": "전국",
+      "date": "2026-11-24",
+      "summary": "「대법원장 탄핵소추 추진에 우려를 표한다」는 성명을 내고 신중한 재고를 촉구했다. 재판 결론이나 사법행정상 판단에 대한 이견이 탄핵 논의로 이어지는 선례가 남으면 법관이 법리보다 재판 이후 파장을 먼저 헤아리게 될 것이라고 지적했다.",
+      "source": {
+        "outlet": "중앙일보",
+        "title": "경실련도 “민주당, 조희대 탄핵 재고해야”…탄핵 반대 각계 줄성명",
+        "date": "2026-11-24",
+        "url": "https://www.joongang.co.kr/article/25481484"
+      }
+    },
+    {
+      "id": "l-ex-chief",
+      "name": "전임 지방변호사회장협의회",
+      "category": "legal",
+      "issuer": "지방변호사회 회장 출신들",
+      "type": "성명",
+      "region": "전국",
+      "date": "2026-11-23",
+      "summary": "정치적 이해관계에 따라 국가권력을 행사해 사법부의 권위와 신뢰를 추락시킨다면 어느 국민이 법원의 판결을 존중하겠느냐며 탄핵 추진을 비판했다.",
+      "source": {
+        "outlet": "중앙일보",
+        "title": "경실련도 “민주당, 조희대 탄핵 재고해야”…탄핵 반대 각계 줄성명",
+        "date": "2026-11-24",
+        "url": "https://www.joongang.co.kr/article/25481484"
+      }
+    },
+    {
+      "id": "l-women-lawyers",
+      "name": "한국여성변호사회 전직 회장단·대한변협 전 회장",
+      "category": "legal",
+      "issuer": "전·현직 법조단체 수장 15명",
+      "type": "성명",
+      "region": "전국",
+      "date": "2026-12-02",
+      "summary": "대한변호사협회 전 회장 9명과 한국여성변호사회 전 회장 6명 등 15명이 탄핵 추진 철회를 요구하는 성명을 냈다.",
+      "source": {
+        "outlet": "시사저널",
+        "title": "침묵 지킨 조희대, 들끓는 법조계…변협 원로부터 민변까지 “탄핵 중단”",
+        "date": "2026-12-02",
+        "url": "https://www.sisajournal.com/news/articleView.html?idxno=395978"
+      }
+    },
+    {
+      "id": "l-minbyun-1",
+      "name": "민주사회를 위한 변호사모임 (민변)",
+      "category": "legal",
+      "issuer": "민변",
+      "type": "성명",
+      "region": "전국",
+      "date": "2026-12-01",
+      "summary": "조 대법원장의 즉각 사퇴를 촉구하는 동시에, 판결 결과를 기폭제로 삼는 법관 탄핵은 중단돼야 한다고 밝혔다. 탄핵은 그 시도만으로도 사법권 독립 침해 논란을 부르고, 소추가 의결되면 대법원 재판과 사법행정 전반에 영향이 가해진다고 지적했다.",
+      "source": {
+        "outlet": "연합뉴스",
+        "title": "진보성향 민변도 “소모적 대법원장 탄핵 중단…재판독립 침해”",
+        "date": "2026-12-01",
+        "url": "https://www.yna.co.kr/view/AKR20261201173600004"
+      }
+    },
+    {
+      "id": "l-minbyun-2",
+      "name": "민주사회를 위한 변호사모임 (민변)",
+      "category": "legal",
+      "issuer": "민변",
+      "type": "성명",
+      "region": "전국",
+      "date": "2026-12-11",
+      "summary": "탄핵소추가 의결된 점은 우려스럽다며, 헌법재판소가 정년 도과 전에 충실하고 신속하게 결론을 내려야 한다고 촉구했다. 국회가 소추안 보고 하루 만에 별다른 조사 절차 없이 표결을 강행한 점도 헌정사상 첫 대법원장 탄핵의 무게에 걸맞지 않다고 비판했다.",
+      "source": {
+        "outlet": "뉴시스",
+        "title": "민변 “조희대 탄핵소추 의결 우려스러워…헌재, 신속 결론 내려야”",
+        "date": "2026-12-11",
+        "url": "https://www.newsis.com/view/NISX20261211_0003905816"
+      }
+    },
+    {
+      "id": "l-chakhan",
+      "name": "착한법 만드는 사람들",
+      "category": "legal",
+      "issuer": "사단법인 착한법 만드는 사람들",
+      "type": "성명",
+      "region": "전국",
+      "date": "2026-11-21",
+      "summary": "탄핵소추권을 사법부 압박의 도구로 삼는 대법원장 탄핵 추진을 즉각 중단하라고 촉구했다. 구체적 위헌·위법 사실 없이 탄핵소추권을 행사하는 것은 권한 남용이며, 재판이 마음에 들지 않는다고 법관을 탄핵으로 단죄한다면 국회가 대법원 위의 상급심 노릇을 하겠다는 것이라고 비판했다.",
+      "source": {
+        "outlet": "뉴시스",
+        "title": "변호사단체 “조희대 탄핵, 국회가 상급심 노릇 하겠다는 것”",
+        "date": "2026-11-21",
+        "url": "https://www.newsis.com/view/NISX20261121_0003877772"
+      }
+    },
+    {
+      "id": "l-17th",
+      "name": "사법연수원 17기 법조인",
+      "category": "legal",
+      "issuer": "이석연 변호사 등 71명",
+      "type": "성명",
+      "region": "전국",
+      "date": "2026-12-03",
+      "summary": "이재명 정부에서 국민통합위원장을 지낸 이석연 변호사 등 사법연수원 17기 법조인 71명이 탄핵 추진 중단을 촉구하는 성명을 냈다.",
+      "source": {
+        "outlet": "중앙일보",
+        "title": "[사설] 반헌법적 대법원장 탄핵 추진, 이젠 멈춰야 한다",
+        "date": "2026-12-04",
+        "url": "https://www.joongang.co.kr/article/25484803"
+      }
+    },
+    {
+      "id": "l-lawschool",
+      "name": "전국 법학전문대학원(로스쿨) 학생",
+      "category": "legal",
+      "issuer": "25개 로스쿨 학생 1,063명",
+      "type": "공동성명",
+      "region": "전국",
+      "date": "2026-12-13",
+      "summary": "충분한 숙의 없는 탄핵이 법관의 독립적 판단을 위축시키고 사법부 기능을 약화할 수 있다고 우려하며, 국가기관에 헌법상 권력의 한계를 준수하고 사법권 독립을 존중하라고 촉구했다.",
+      "source": {
+        "outlet": "헤럴드경제",
+        "title": "“법치가 무너져도 침묵할건가”…청년들의 분노, 대자보로 분출됐다",
+        "date": "2026-12-14",
+        "url": "https://biz.heraldcorp.com/article/10968697"
+      }
+    },
+    {
+      "id": "l-professors",
+      "name": "전국 법학 교수",
+      "category": "legal",
+      "issuer": "‘사법 독립의 침해를 우려하는 법학 교수 일동’ 182명",
+      "type": "공동성명",
+      "region": "전국",
+      "date": "2026-12-14",
+      "summary": "「대법원장 탄핵소추에 대한 법학 교수 성명」을 내고, 소추가 적법성과 탄핵 사유 해당성에 대한 숙의를 거쳤는지, 직무 정지 자체만을 목적으로 한 것은 아닌지 물었다. 이번 소추는 대법원장 개인이 아니라 모든 법관의 재판상 독립에 대한 위협이라고 밝혔다.",
+      "source": {
+        "outlet": "뉴시스",
+        "title": "법학교수 180여명 ‘대법원장 탄핵’ 분노…“재판 독립 위협”(종합)",
+        "date": "2026-12-14",
+        "url": "https://www.newsis.com/view/NISX20261214_0003908612"
+      }
+    },
+    {
+      "id": "l-lawyers-895",
+      "name": "변호사 시국선언",
+      "category": "legal",
+      "issuer": "변호사 895명 (30여 명 기자회견)",
+      "type": "시국선언",
+      "region": "서울",
+      "date": "2026-12-14",
+      "summary": "서울 서초구 서울지방변호사회관 앞에서 기자회견을 열고, 권력 남용을 견제해야 할 탄핵제도가 도리어 권력 남용의 수단으로 전락했다고 비판했다. 헌법재판소에 정치적 압력에 흔들리지 말고 엄정하고 신속하게 결정하라고 촉구했다.",
+      "quote": "국회는 사법부를 견제할 수 있으나 지휘할 수 없으며, 사법행정을 감사할 수 있으나 재판을 정치적으로 심판할 수 없다.",
+      "source": {
+        "outlet": "연합뉴스",
+        "title": "변호사 895명 ‘曺탄핵’ 규탄 시국선언…“권력남용 수단 돼”",
+        "date": "2026-12-14",
+        "url": "https://www.yna.co.kr/view/AKR20261214132700004"
+      }
+    },
+    {
+      "id": "l-seoul-bar",
+      "name": "서울지방변호사회",
+      "category": "legal",
+      "issuer": "서울변회 (조순열 회장)",
+      "type": "성명",
+      "region": "서울",
+      "date": "2026-12-14",
+      "summary": "대법원장 탄핵소추안 가결에 유감을 표하며 헌법재판소의 조속한 결정을 촉구했다. 재판 절차와 결론에 대한 정치적 이견이 그 자체로 탄핵 사유가 되어서는 안 되며, 직무정지로 전원합의체 운영과 대법관 임명제청 등 사법부 기능에 차질이 생길 수 있다고 우려했다.",
+      "source": {
+        "outlet": "연합뉴스",
+        "title": "법학교수 171명·변호사 895명 시국성명…‘曺탄핵’ 규탄 확산(종합)",
+        "date": "2026-12-14",
+        "url": "https://www.yna.co.kr/view/AKR20261214132751004"
+      }
+    },
+    {
+      "id": "l-young-lawyers",
+      "name": "새로운 미래를 위한 청년변호사모임(새변)",
+      "category": "legal",
+      "issuer": "청년변호사모임",
+      "type": "성명",
+      "region": "전국",
+      "date": "2026-12-14",
+      "summary": "사법부 독립을 훼손하는 정치적 시도를 강력히 규탄하고, 판결에 대한 비판과 법관의 신분을 위협하는 정치적 압박은 명백히 구별돼야 한다고 강조했다.",
+      "quote": "오늘은 대법원장이 그 대상이지만, 내일은 일선 법관이 그 대상이 될 수 있다.",
+      "source": {
+        "outlet": "연합뉴스",
+        "title": "법학교수 171명·변호사 895명 시국성명…‘曺탄핵’ 규탄 확산(종합)",
+        "date": "2026-12-14",
+        "url": "https://www.yna.co.kr/view/AKR20261214132751004"
+      }
+    },
+    {
+      "id": "c-ccaj",
+      "name": "경제정의실천시민연합",
+      "category": "civic",
+      "issuer": "경실련 정치개혁위원회",
+      "type": "성명",
+      "region": "서울",
+      "date": "2026-11-24",
+      "summary": "「법관 탄핵은 답이 아니다」 성명을 내고, 판결이 마음에 들지 않는다는 이유로 대법원장을 탄핵하겠다는 데 동의하기 어렵다고 밝혔다. 사법부의 계엄 대응을 비판하면서도 탄핵은 부적절하다는 입장을 냈다.",
+      "quote": "판결이 불만족스러울 때마다 법관을 탄핵할 수 있다면 정치권의 눈치를 보지 않고 판결할 법관이 누가 남겠는가.",
+      "source": {
+        "outlet": "중앙일보",
+        "title": "경실련도 “민주당, 조희대 탄핵 재고해야”…탄핵 반대 각계 줄성명",
+        "date": "2026-11-24",
+        "url": "https://www.joongang.co.kr/article/25481484"
+      }
+    },
+    {
+      "id": "c-ngokorea",
+      "name": "한국NGO연합",
+      "category": "civic",
+      "issuer": "한국NGO연합 등 3개 단체 공동",
+      "type": "기자회견",
+      "region": "서울",
+      "date": "2026-11-19",
+      "summary": "자유대한민국수호국제연대·한국교육자유시민연합과 함께 대법원 앞에서 공동 기자회견을 열고, 민주당의 국정조사와 탄핵 추진 중단을 요구했다. 탄핵 사유와 증거를 구체적으로 제시하지 못한다면 탄핵 위협과 사퇴 압박을 즉각 중단해야 한다고 밝혔다.",
+      "source": {
+        "outlet": "한국NGO신문",
+        "title": "시민단체 “조희대 대법원장 탄핵 압박 중단하라”…사법권 독립 수호 촉구",
+        "date": "2026-11-19",
+        "url": "https://www.ngonews.kr/news/articleView.html?idxno=243681"
+      }
+    },
+    {
+      "id": "c-free-korea",
+      "name": "자유대한민국수호국제연대",
+      "category": "civic",
+      "issuer": "자유대한민국수호국제연대",
+      "type": "기자회견",
+      "region": "서울",
+      "date": "2026-11-19",
+      "summary": "한국NGO연합·한국교육자유시민연합과 공동 기자회견을 열고 사법권 독립 수호와 탄핵 추진 중단을 촉구했다.",
+      "source": {
+        "outlet": "더퍼블릭",
+        "title": "시민단체들 “조희대 탄핵 추진 중단하라”…민주당에 사법독립 수호 촉구",
+        "date": "2026-11-19",
+        "url": "https://www.thepublic.kr/news/articleView.html?idxno=327628"
+      }
+    },
+    {
+      "id": "c-edu-freedom",
+      "name": "한국교육자유시민연합",
+      "category": "civic",
+      "issuer": "한국교육자유시민연합",
+      "type": "기자회견",
+      "region": "서울",
+      "date": "2026-11-19",
+      "summary": "공동 기자회견문을 낭독하며, 정치적 이해관계에 따라 대법원장을 국정조사대에 세우고 탄핵으로 위협한다면 그 피해는 공정한 재판을 받아야 할 국민 모두에게 돌아간다고 밝혔다.",
+      "source": {
+        "outlet": "한국NGO신문",
+        "title": "시민단체 “조희대 대법원장 탄핵 압박 중단하라”…사법권 독립 수호 촉구",
+        "date": "2026-11-19",
+        "url": "https://www.ngonews.kr/news/articleView.html?idxno=243681"
+      }
+    },
+    {
+      "id": "c-national-action",
+      "name": "사법파괴 저지 국민행동",
+      "category": "civic",
+      "issuer": "한국공화협회 등 12개 단체 연대 (공동대표 4인)",
+      "type": "연대체·기자회견",
+      "region": "서울",
+      "date": "2026-12-11",
+      "summary": "중도 성향을 표방하는 시민사회단체와 개인이 결성해 국회 소통관에서 기자회견을 열고, 탄핵소추 철회와 헌법재판소의 신속한 각하·기각을 촉구했다. 13일에는 안국역 인근에서 40여 명이 참가한 규탄 집회를 열었다.",
+      "source": {
+        "outlet": "뉴스웍스",
+        "title": "중도 시민단체 ‘사법파괴 저지 국민행동’ 출범…“조희대 탄핵소추 철회해야”",
+        "date": "2026-12-11",
+        "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=906404"
+      }
+    },
+    {
+      "id": "c-freedom-citizens",
+      "name": "자유민주국민운동",
+      "category": "civic",
+      "issuer": "자유민주국민운동",
+      "type": "집회",
+      "region": "서울",
+      "date": "2026-12-13",
+      "summary": "종로구에서 낮 12시부터 탄핵 추진을 규탄하는 시위를 열었다. 같은 날 사법파괴저지국민행동도 안국역 인근에서 집회를 열어 헌법재판소 인근 시위를 이어갔다.",
+      "source": {
+        "outlet": "연합뉴스",
+        "title": "조희대 대법원장 탄핵 추진 규탄 집회…“사법파괴 저지”",
+        "date": "2026-12-13",
+        "url": "https://www.yna.co.kr/view/AKR20261213037500004"
+      }
+    },
+    {
+      "id": "c-women-net",
+      "name": "한국여성정치네트워크",
+      "category": "civic",
+      "issuer": "한국여성정치네트워크 (대표 이선희)",
+      "type": "성명",
+      "region": "서울",
+      "date": "2026-12-10",
+      "summary": "표결 당일 「조희대 대법원장 탄핵소추안 표결 강행을 중단하라」는 성명을 내고, 탄핵의 실질적 목적이 직무정지 효력을 이용해 임기를 사실상 종료시키려는 데 있다고 비판했다. 유엔 특별보고관의 경고를 무겁게 받아들이라고 촉구했다.",
+      "source": {
+        "outlet": "한국여성정치네트워크 (공식 성명)",
+        "title": "2026. 12. 10 조희대 대법원장 탄핵소추안 표결 강행을 중단하라!",
+        "date": "2026-12-10",
+        "url": "https://www.womennet.kr/article/?bmode=view&idx=176929186"
+      }
+    },
+    {
+      "id": "m-chosun-1",
+      "name": "조선일보",
+      "category": "media",
+      "issuer": "사설",
+      "type": "사설",
+      "region": "전국",
+      "date": "2026-12-04",
+      "summary": "「탄핵 사유 얼마나 자신 없으면 260쪽이나 늘어놨을까」 — 탄핵소추안 초안이 260쪽에 이른다며, 탄핵 사유가 명백하면 소추안이 길 필요가 없다고 비판했다.",
+      "source": {
+        "outlet": "조선일보",
+        "title": "[사설] 탄핵 사유 얼마나 자신 없으면 260쪽이나 늘어놨을까",
+        "date": "2026-12-04",
+        "url": "https://www.chosun.com/opinion/editorial/2026/12/04/666Y7SAELFCVZCKDY66CT5EGVM/"
+      }
+    },
+    {
+      "id": "m-chosun-2",
+      "name": "조선일보",
+      "category": "media",
+      "issuer": "사설",
+      "type": "사설",
+      "region": "전국",
+      "date": "2026-12-09",
+      "summary": "「“죽었다 깨어나도 기각 못한다”던 탄핵안, 너절한 잡동사니뿐」 — 공개된 탄핵 사유가 그간의 시빗거리를 이어 붙인 것에 불과하다고 평가했다.",
+      "source": {
+        "outlet": "조선일보",
+        "title": "[사설] “죽었다 깨어나도 기각 못한다”던 탄핵안, 너절한 잡동사니뿐",
+        "date": "2026-12-09",
+        "url": "https://www.chosun.com/opinion/editorial/2026/12/09/UDNDYDLGLVF3RAOZZB4J2Q6RAU/"
+      }
+    },
+    {
+      "id": "m-chosun-3",
+      "name": "조선일보",
+      "category": "media",
+      "issuer": "사설",
+      "type": "사설",
+      "region": "전국",
+      "date": "2026-12-11",
+      "summary": "「대법원장 탄핵 방조한 대통령, 헌법수호 의무 위반 아닌가」 — 대통령이 우려를 표명하거나 만류하지 않은 것을 두고 헌법 수호 의무 위반 논란을 제기했다.",
+      "source": {
+        "outlet": "조선일보",
+        "title": "[사설] 대법원장 탄핵 방조한 대통령, 헌법수호 의무 위반 아닌가",
+        "date": "2026-12-11",
+        "url": "https://www.chosun.com/opinion/editorial/2026/12/11/ELGTGIBPXBEMHP72CG33JIPFMU/"
+      }
+    },
+    {
+      "id": "m-chosun-4",
+      "name": "조선일보",
+      "category": "media",
+      "issuer": "사설",
+      "type": "사설",
+      "region": "전국",
+      "date": "2026-12-12",
+      "summary": "「헌재, 대법원장 탄핵 심판을 최단시일 내에 결론 내야 한다」 — 탄핵 사유가 될 만한 내용이 거의 없다며, 전직 대통령 탄핵 심판보다 훨씬 빠른 시일 내에 결론을 내려야 한다고 촉구했다.",
+      "source": {
+        "outlet": "조선일보",
+        "title": "[사설] 헌재, 대법원장 탄핵 심판을 최단시일 내에 결론 내야 한다",
+        "date": "2026-12-12",
+        "url": "https://www.chosun.com/opinion/editorial/2026/12/12/7LXDLVHYPNDEJDDMB6QENPBMFE/"
+      }
+    },
+    {
+      "id": "m-joongang-1",
+      "name": "중앙일보",
+      "category": "media",
+      "issuer": "사설",
+      "type": "사설",
+      "region": "전국",
+      "date": "2026-12-04",
+      "summary": "「반헌법적 대법원장 탄핵 추진, 이젠 멈춰야 한다」 — 전국법원장회의 입장을 전하며 사법독립·삼권분립을 훼손하는 무리수를 접어야 한다고 주장했다.",
+      "source": {
+        "outlet": "중앙일보",
+        "title": "[사설] 반헌법적 대법원장 탄핵 추진, 이젠 멈춰야 한다",
+        "date": "2026-12-04",
+        "url": "https://www.joongang.co.kr/article/25484803"
+      }
+    },
+    {
+      "id": "m-joongang-2",
+      "name": "중앙일보",
+      "category": "media",
+      "issuer": "사설",
+      "type": "사설",
+      "region": "전국",
+      "date": "2026-12-08",
+      "summary": "「타당성도, 명분도 없이 대법원장 ‘탄핵열차’ 출발시킨 여당」 — 탄핵 사유가 대법원장 탄핵 사유가 되기에 턱없이 부족한 내용으로 채워졌다고 비판했다.",
+      "source": {
+        "outlet": "중앙일보",
+        "title": "[사설] 타당성도, 명분도 없이 대법원장 ‘탄핵열차’ 출발시킨 여당",
+        "date": "2026-12-08",
+        "url": "https://www.joongang.co.kr/article/25485840"
+      }
+    },
+    {
+      "id": "m-joongang-3",
+      "name": "중앙일보",
+      "category": "media",
+      "issuer": "사설",
+      "type": "사설",
+      "region": "전국",
+      "date": "2026-12-10",
+      "summary": "「2026년 12월 10일, 민주주의가 탄핵 당했다」 — 탄핵 사유가 헌법재판소가 확립한 기준에 부합하지 않는다고 지적하며, 역사가 이날을 사법부 독립과 민주주의가 탄핵당한 날로 기록할 것이라고 평가했다.",
+      "source": {
+        "outlet": "중앙일보",
+        "title": "[사설] 2026년 12월 10일, 민주주의가 탄핵 당했다",
+        "date": "2026-12-10",
+        "url": "https://www.joongang.co.kr/article/25486599"
+      }
+    },
+    {
+      "id": "m-donga-1",
+      "name": "동아일보",
+      "category": "media",
+      "issuer": "사설",
+      "type": "사설",
+      "region": "전국",
+      "date": "2026-12-08",
+      "summary": "「여당은 자제하고, 법원은 의연해야」 — 탄핵소추안 공개와 법원의 잇따른 반대 입장을 전하며 여당의 자제를 요구했다.",
+      "source": {
+        "outlet": "동아일보",
+        "title": "[사설] 여당은 자제하고, 법원은 의연해야 (사설 목록)",
+        "date": "2026-12-08",
+        "url": "https://www.donga.com/news/Pdf/List_0401"
+      }
+    },
+    {
+      "id": "m-donga-2",
+      "name": "동아일보",
+      "category": "media",
+      "issuer": "사설",
+      "type": "사설",
+      "region": "전국",
+      "date": "2026-12-10",
+      "summary": "「끝내 대법원장 탄핵소추…헌재가 얼룩을 지워낼 수 있을까」 — 가결 소식과 함께 헌법재판소의 판단에 무게를 실었다. 표결은 찬성 169·반대 4·기권 3·무효 4였다고 전했다.",
+      "source": {
+        "outlet": "동아일보",
+        "title": "[사설] 끝내 대법원장 탄핵소추…헌재가 얼룩을 지워낼 수 있을까",
+        "date": "2026-12-10",
+        "url": "https://www.donga.com/news/Pdf/List_0401"
+      }
+    },
+    {
+      "id": "m-hankyung-1",
+      "name": "한국경제신문",
+      "category": "media",
+      "issuer": "사설",
+      "type": "사설",
+      "region": "전국",
+      "date": "2026-12-06",
+      "summary": "「법원장들도 “부당한 탄핵 반대”…귀닫은 與, 무리수 멈춰야」 — 탄핵 사유 중 어느 것 하나 수긍하기 어렵다며 여당에 탄핵 추진 중단을 요구했다.",
+      "source": {
+        "outlet": "한국경제",
+        "title": "[사설] 법원장들도 “부당한 탄핵 반대”…귀닫은 與, 무리수 멈춰야",
+        "date": "2026-12-06",
+        "url": "https://www.hankyung.com/article/2026120624411"
+      }
+    },
+    {
+      "id": "m-hankyung-2",
+      "name": "한국경제신문",
+      "category": "media",
+      "issuer": "사설",
+      "type": "사설",
+      "region": "전국",
+      "date": "2026-12-11",
+      "summary": "「헌정사 초유의 대법원장 탄핵…헌재, 신속하게 결론 내야」 — 가결 경위를 전하며 법조계를 비롯한 각계의 우려에도 강행됐다고 지적하고, 헌재의 신속한 결론을 촉구했다.",
+      "source": {
+        "outlet": "한국경제",
+        "title": "[사설] 헌정사 초유의 대법원장 탄핵…헌재, 신속하게 결론 내야",
+        "date": "2026-12-11",
+        "url": "https://plus.hankyung.com/apps/newsinside.view?aid=2026121029691&appinfo=&category=NEWSPAPER&face=A035&gnb=no"
+      }
+    },
+    {
+      "id": "m-hankyung-3",
+      "name": "한국경제신문",
+      "category": "media",
+      "issuer": "사설",
+      "type": "사설",
+      "region": "전국",
+      "date": "2026-12-14",
+      "summary": "「탄핵부터 인사까지…민심과 거꾸로 가는 집권 여당」 — 국제법률가위원회(ICJ)·미국변호사협회(ABA)의 비판 성명과 대학가 시국선언을 전하며 여당이 민심과 거꾸로 가고 있다고 비판했다.",
+      "source": {
+        "outlet": "한국경제",
+        "title": "[사설] 탄핵부터 인사까지…민심과 거꾸로 가는 집권 여당",
+        "date": "2026-12-14",
+        "url": "https://plus.hankyung.com/apps/newsinside.view?aid=2026121367621&appinfo=&category=NEWSPAPER&face=A035&gnb=no"
+      }
+    },
+    {
+      "id": "m-hankookilbo",
+      "name": "한국일보",
+      "category": "media",
+      "issuer": "사설",
+      "type": "사설",
+      "region": "전국",
+      "date": "2026-12-10",
+      "summary": "「삼권분립 무너졌다…첫 대법원장 탄핵소추·직무정지」 — 집권세력이 정파적 이해 때문에 권력분립이라는 헌정의 기둥을 허문 날로 기록될 것이라고 평가했다.",
+      "source": {
+        "outlet": "연합뉴스 (주요 신문 사설 요약)",
+        "title": "[전국 주요 신문 사설](11일 조간)",
+        "date": "2026-12-11",
+        "url": "https://www.yna.co.kr/view/AKR20261211017600011"
+      }
+    },
+    {
+      "id": "m-kukmin",
+      "name": "국민일보",
+      "category": "media",
+      "issuer": "사설",
+      "type": "사설",
+      "region": "전국",
+      "date": "2026-12-11",
+      "summary": "「대법원장 탄핵안 가결한 與, 후대가 엄정히 판단할 것」 — 탄핵을 강행한 여당에 대한 역사적 책임을 강조했다.",
+      "source": {
+        "outlet": "연합뉴스 (주요 신문 사설 요약)",
+        "title": "[전국 주요 신문 사설](11일 조간)",
+        "date": "2026-12-11",
+        "url": "https://www.yna.co.kr/view/AKR20261211017600011"
+      }
+    },
+    {
+      "id": "m-maeil",
+      "name": "매일신문",
+      "category": "media",
+      "issuer": "지역 언론 (특집 페이지)",
+      "type": "특집·아카이브",
+      "region": "대구",
+      "date": "2026-12-14",
+      "summary": "전국 대학가 시국선언을 모은 온라인 특집 「조희대 탄핵 반대 시국선언」을 개설하고, 대학 시국선언 원문 119건과 낭독 영상 135건을 수록했다. 대학명·발표 주체·키워드별 검색과 대구경북 대학 별도 모아보기를 제공한다.",
+      "source": {
+        "outlet": "매일신문",
+        "title": "[대법원장 탄핵 소추] 대학생부터 교수·변호사·중학생까지 시국선언 확산",
+        "date": "2026-12-14",
+        "url": "https://www.imaeil.com/page/view/2026121416552115575"
+      }
+    },
+    {
+      "id": "i-un",
+      "name": "유엔 법관·변호사 독립성 특별보고관",
+      "category": "intlorg",
+      "issuer": "마거릿 새터스웨이트 특별보고관",
+      "type": "성명·서한",
+      "region": "해외",
+      "date": "2026-12-08",
+      "summary": "성명과 서한을 통해 성급한 탄핵이 권력분립과 사법부 독립, 공정한 재판을 받을 권리의 보호 장치를 약화시킬 수 있다고 경고했다. 정치권이 선호하지 않는 판결을 이유로 법관을 해임할 수 있다는 선례가 만들어질 수 있다고 우려했다.",
+      "quote": "Taken collectively, these factors suggest that judicial independence is under threat in the Republic of Korea.",
+      "source": {
+        "outlet": "Reuters",
+        "title": "South Korea opposition calls chief justice impeachment political retaliation",
+        "date": "2026-12-11",
+        "url": "https://theprint.in/world/south-korea-opposition-calls-chief-justice-impeachment-political-retaliation/3123653/"
+      }
+    },
+    {
+      "id": "i-icj",
+      "name": "국제법률가위원회 (ICJ)",
+      "category": "intlorg",
+      "issuer": "ICJ (제네바)",
+      "type": "성명",
+      "region": "해외",
+      "date": "2026-12-10",
+      "summary": "가결 당일 성명을 내고 「한국 국회의 탄핵소추안 가결을 규탄한다」며, 이번 조치가 사법부 독립과 권력분립을 지켜야 할 국제법상 의무에 명백히 배치된다고 밝혔다. 탄핵 사유 대부분이 판결의 내용·시기·처리 방식에 관한 것이라고 지적했다.",
+      "quote": "Impeachment without clear constitutional justification and without proper process in response to judgments viewed unfavourably by the Government makes it a tool to influence a court's composition and pending litigation.",
+      "source": {
+        "outlet": "ICJ (공식 성명)",
+        "title": "Republic of Korea: impeachment vote against Supreme Court Chief Justice Jo Hee-de violates judicial independence",
+        "date": "2026-12-10",
+        "url": "https://www.icj.org/republic-of-korea-impeachment-vote-against-supreme-court-chief-justice-jo-hee-de-violates-judicial-independence/"
+      }
+    },
+    {
+      "id": "i-iaj",
+      "name": "국제법관협회 (IAJ)",
+      "category": "intlorg",
+      "issuer": "IAJ 회장단 (93개국 법관단체)",
+      "type": "성명",
+      "region": "해외",
+      "date": "2026-12-02",
+      "summary": "직무의 정당한 행사 과정에서 내린 판결에 대한 이견을 이유로 판사를 탄핵하려는 시도는 허용될 수 없다며, 탄핵 추진 즉각 중단과 법왜곡죄 재검토를 촉구했다. 조 대법원장에 대한 탄핵 추진이 사법부 독립·권력분립·법치주의를 위협한다고 밝혔다.",
+      "source": {
+        "outlet": "세계일보",
+        "title": "[단독] 국제법관협회 회장단 “조희대 대법원장 탄핵 추진, 즉각 중단해야”",
+        "date": "2026-12-03",
+        "url": "https://www.segye.com/newsView/20261203507258"
+      }
+    },
+    {
+      "id": "i-aba",
+      "name": "미국변호사협회 (ABA)",
+      "category": "intlorg",
+      "issuer": "바버라 J. 하워드 회장",
+      "type": "성명",
+      "region": "해외",
+      "date": "2026-12-09",
+      "summary": "가결 전날 회장 명의 성명을 내고, 탄핵 추진에 우려를 표한 대한변호사협회의 성명을 지지한다고 밝혔다. 독립적인 사법부는 법치주의 수호에 필수적이며, 사법부에 책임을 묻는 과정에서도 헌법적 안전장치를 존중해야 한다고 강조했다.",
+      "source": {
+        "outlet": "연합뉴스",
+        "title": "국제법률가위 성명 “曺탄핵안 가결, 국제법상 의무 명백히 위반”",
+        "date": "2026-12-11",
+        "url": "https://www.yna.co.kr/view/AKR20261211109500004"
+      }
+    },
+    {
+      "id": "i-iba",
+      "name": "세계변호사협회 (IBA)",
+      "category": "intlorg",
+      "issuer": "IBA",
+      "type": "성명",
+      "region": "해외",
+      "date": "2026-11-26",
+      "summary": "조 대법원장 탄핵소추 추진에 우려를 표명한 대한변호사협회 성명을 지지한다는 성명을 냈다. 사법적 책임은 헌법적 한계 안에서 사법부 독립과 권력분립, 공정한 재판을 받을 권리를 존중하는 방식으로 물어야 하며, 재판 결과에 대한 이견이 파면 사유가 되어서는 안 된다고 밝혔다.",
+      "source": {
+        "outlet": "국제변호사협회(IBA, 공식 성명)",
+        "title": "IBA supports Korean Bar Association statement of concern over proposed impeachment of Chief Justice of Korea",
+        "date": "2026-11-26",
+        "url": "https://www.ibanet.org/IBA-supports-Korean-Bar-Association-statement-of-concern-over-proposed-impeachment-of-Chief-Justice-of-Korea"
+      },
+      "quote": "사법부에 대한 감시와 검증은 정당하고 필요하지만, 헌법적 안전장치를 존중해야 한다. 사법적 판단에 대한 의견 불일치가 파면의 근거로 변질돼서는 안 된다."
+    },
+    {
+      "id": "i-lawasia",
+      "name": "아시아·태평양지역법률가협회 (LAWASIA)",
+      "category": "intlorg",
+      "issuer": "LAWASIA",
+      "type": "성명",
+      "region": "해외",
+      "date": null,
+      "summary": "조 대법원장 탄핵 추진에 우려를 표명한 성명을 냈다. 국제변호사협회(IBA) 성명에 앞서 나온 국제 법조단체의 첫 우려 표명으로 보도됐다.",
+      "source": {
+        "outlet": "연합뉴스",
+        "title": "세계변호사협회 \"조희대 대법원장 탄핵 우려…중대한 후폭풍\"",
+        "date": "2026-11-27",
+        "url": "https://www.yna.co.kr/view/AKR20261127166500004"
+      }
+    },
+    {
+      "id": "i-ft",
+      "name": "파이낸셜타임스 (FT)",
+      "category": "foreign",
+      "issuer": "Financial Times",
+      "type": "보도",
+      "region": "해외",
+      "date": "2026-12-10",
+      "summary": "「South Korea impeaches top judge as judiciary fight deepens」 — 탄핵이 사법제도 개편을 밀어붙이는 여당과 사법부의 갈등이 깊어지는 가운데 이뤄졌다고 전하고, 유엔 특별보고관의 서한과 사법부 독립 우려를 함께 보도했다.",
+      "note": "외신은 반대 성명을 낸 것이 아니라 사법부 독립 우려를 집중 보도한 언론입니다.",
+      "source": {
+        "outlet": "Korea JoongAng Daily (FT 보도 인용)",
+        "title": "Foreign media flag judicial independence fears after South Korea chief justice impeachment",
+        "date": "2026-12-11",
+        "url": "https://www.koreajoongangdaily.com/korea/foreign-press-flags-judicial-independence-fears-after-chief-justice-impeached/13018354"
+      }
+    },
+    {
+      "id": "i-reuters",
+      "name": "로이터 (Reuters)",
+      "category": "foreign",
+      "issuer": "Reuters",
+      "type": "보도",
+      "region": "해외",
+      "date": "2026-12-11",
+      "summary": "야당이 헌법재판소에 신속한 기각을 촉구하며 탄핵을 정부에 불리한 판결에 대한 보복으로 규정했다고 전하고, 유엔 특별보고관의 「사법부 독립이 위협받고 있다」는 경고를 비중 있게 보도했다.",
+      "note": "외신은 반대 성명을 낸 것이 아니라 사법부 독립 우려를 집중 보도한 언론입니다.",
+      "source": {
+        "outlet": "Reuters (ReutersFeed)",
+        "title": "South Korea opposition calls chief justice impeachment political retaliation",
+        "date": "2026-12-11",
+        "url": "https://theprint.in/world/south-korea-opposition-calls-chief-justice-impeachment-political-retaliation/3123653/"
+      }
+    },
+    {
+      "id": "i-afp",
+      "name": "AFP 통신",
+      "category": "foreign",
+      "issuer": "AFP",
+      "type": "보도",
+      "region": "해외",
+      "date": "2026-12-10",
+      "summary": "「South Korea lawmakers impeach chief justice in historic first」 — 비판론자들이 이번 조치가 권력분립을 위협한다고 지적한다고 전하고, 조 대법원장이 탄핵 사유가 부당하다고 반박한 내용을 보도했다.",
+      "note": "외신은 반대 성명을 낸 것이 아니라 사법부 독립 우려를 집중 보도한 언론입니다.",
+      "source": {
+        "outlet": "Bangkok Post (AFP)",
+        "title": "South Korea lawmakers impeach chief justice in historic first",
+        "date": "2026-12-10",
+        "url": "https://www.bangkokpost.com/world/3370006/south-korea-lawmakers-impeach-chief-justice-in-historic-first"
+      }
+    },
+    {
+      "id": "i-nyt",
+      "name": "뉴욕타임스 (NYT)",
+      "category": "foreign",
+      "issuer": "The New York Times",
+      "type": "보도",
+      "region": "해외",
+      "date": "2026-12-10",
+      "summary": "「In a First, South Korea’s Supreme Court Chief Justice Is Impeached」 — 이재명 대통령의 사법부 개편 시도가 정점에 이른 사건으로 평가하고, 전국 법관들이 사법부 독립에 대한 정치적 침해를 경고하는 성명을 냈다고 전했다.",
+      "note": "외신은 반대 성명을 낸 것이 아니라 사법부 독립 우려를 집중 보도한 언론입니다.",
+      "source": {
+        "outlet": "The New York Times (신디케이션)",
+        "title": "In a First, South Korea’s Supreme Court Chief Justice Is Impeached",
+        "date": "2026-12-10",
+        "url": "https://dnyuz.com/2026/12/10/in-a-first-south-koreas-supreme-court-chief-justice-is-impeached/"
+      }
+    }
+  ],
+  "trend": {
+    "note": "대학가 시국선언 확산 추이. 집계 기관·기준이 달라 시점별 수치를 그대로 비교하면 안 됩니다.",
+    "university_series": [
+      {
+        "t": "2026-12-12T22:20+09:00",
+        "label": "12.12 22:20",
+        "universities": 87,
+        "declarations": 145,
+        "source": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20261213_0003906753"
+      },
+      {
+        "t": "2026-12-13T12:40+09:00",
+        "label": "12.13 12:40",
+        "universities": 105,
+        "declarations": 176,
+        "source": "문화일보",
+        "url": "https://www.munhwa.com/article/11638306"
+      },
+      {
+        "t": "2026-12-13T19:00+09:00",
+        "label": "12.13 19:00",
+        "universities": 116,
+        "declarations": 221,
+        "source": "중앙일보",
+        "url": "https://www.joongang.co.kr/article/25487200"
+      },
+      {
+        "t": "2026-12-14T06:00+09:00",
+        "label": "12.14 06:00",
+        "universities": 124,
+        "declarations": null,
+        "source": "헤럴드경제",
+        "url": "https://biz.heraldcorp.com/article/10968697"
+      },
+      {
+        "t": "2026-12-14T09:30+09:00",
+        "label": "12.14 09:30",
+        "universities": 125,
+        "declarations": 250,
+        "source": "한국경제TV",
+        "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=202612148367H"
+      },
+      {
+        "t": "2026-12-14T17:06+09:00",
+        "label": "12.14 17:06",
+        "universities": 131,
+        "declarations": 283,
+        "source": "뉴스핌",
+        "url": "https://newspim.com/news/view/20261214000987"
+      },
+      {
+        "t": "2026-12-14T22:15+09:00",
+        "label": "12.14 22:15",
+        "universities": 137,
+        "declarations": 293,
+        "source": "대학시국선언지도",
+        "url": "https://desinger-leejunwon.github.io/campus-declaration-map-2026/"
+      }
+    ],
+    "daily_student_bodies": [
+      {
+        "d": "2026-12-10",
+        "label": "12.10",
+        "count": 1
+      },
+      {
+        "d": "2026-12-11",
+        "label": "12.11",
+        "count": 49
+      },
+      {
+        "d": "2026-12-12",
+        "label": "12.12",
+        "count": 41
+      },
+      {
+        "d": "2026-12-13",
+        "label": "12.13",
+        "count": 5
+      }
+    ],
+    "daily_source": {
+      "outlet": "조선일보",
+      "title": "“계엄 반대” 외쳤던 대학생들 “탄핵 반대”…로스쿨도 25곳 공동 성명",
+      "date": "2026-12-14",
+      "url": "https://www.chosun.com/national/national_general/2026/12/14/H7EGU4D4EJHERL53DXEUT4VPSY/"
+    }
+  },
+  "petitions": {
+    "items": [
+      {
+        "name": "조 대법원장 탄핵 반대 서명운동",
+        "host": "국민의힘 주진우 의원실",
+        "count": "22만 명",
+        "as_of": "2026-12-14 09:00",
+        "source": {
+          "outlet": "헤럴드경제",
+          "url": "https://biz.heraldcorp.com/article/10968697"
+        }
+      },
+      {
+        "name": "탄핵 반대 국민동의청원 (신속한 기각 촉구)",
+        "host": "국회 국민동의청원",
+        "count": "8만 225명",
+        "as_of": "2026-12-14 09:00",
+        "note": "5만 명 요건 충족, 12.11 소관위 회부",
+        "source": {
+          "outlet": "헤럴드경제",
+          "url": "https://biz.heraldcorp.com/article/10968697"
+        }
+      }
+    ]
+  }
+}

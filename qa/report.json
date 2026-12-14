@@ -1,0 +1,232 @@
+{
+  "checks": [
+    {
+      "name": "[mobile] 첫 화면 카드 24건",
+      "ok": true,
+      "detail": 24
+    },
+    {
+      "name": "[mobile] 결과 줄에 총 112건",
+      "ok": true,
+      "detail": "112건 중 24건 표시 · 총 112건 수록"
+    },
+    {
+      "name": "[mobile] 더 보기 버튼 표시",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] 더 보기 → 48건",
+      "ok": true,
+      "detail": 48
+    },
+    {
+      "name": "[mobile] KPI 총계 112",
+      "ok": true,
+      "detail": "112건"
+    },
+    {
+      "name": "[mobile] 가로 스크롤 없음",
+      "ok": true,
+      "detail": {
+        "sw": 390,
+        "iw": 390
+      }
+    },
+    {
+      "name": "[mobile] 지도 17개 시도",
+      "ok": true,
+      "detail": 17
+    },
+    {
+      "name": "[mobile] 지도 버블 17개",
+      "ok": true,
+      "detail": 17
+    },
+    {
+      "name": "[mobile] 지도 클릭 지역 필터",
+      "ok": true,
+      "detail": "제주 / 1건"
+    },
+    {
+      "name": "[mobile] URL에 지역 반영",
+      "ok": true,
+      "detail": "http://127.0.0.1:8777/?region=%EC%A0%9C%EC%A3%BC"
+    },
+    {
+      "name": "[mobile] 지역 필터 해제",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] 지도 키보드 선택",
+      "ok": true,
+      "detail": 24
+    },
+    {
+      "name": "[mobile] 전국 집계 모드",
+      "ok": true,
+      "detail": "전국 대학 시국선언 집계(참고) · 2026-12-14 22:15 기준 "
+    },
+    {
+      "name": "[mobile] 대학 필터(58건 중 24 표시)",
+      "ok": true,
+      "detail": "24 / 58건 중 24건 표시 · 총 112건 수록"
+    },
+    {
+      "name": "[mobile] 검색 '부산'",
+      "ok": true,
+      "detail": 10
+    },
+    {
+      "name": "[mobile] KPI 법조·국제기구 23",
+      "ok": true,
+      "detail": 23
+    },
+    {
+      "name": "[mobile] 해외·국제기구 패널 10건",
+      "ok": true,
+      "detail": 10
+    },
+    {
+      "name": "[mobile] 타임라인 11개",
+      "ok": true,
+      "detail": 11
+    },
+    {
+      "name": "[mobile] 라인차트 7포인트",
+      "ok": true,
+      "detail": 7
+    },
+    {
+      "name": "[mobile] 막대차트 4개",
+      "ok": true,
+      "detail": 4
+    },
+    {
+      "name": "[mobile] 딥링크 복원(대학+경북) 7",
+      "ok": true,
+      "detail": 7
+    },
+    {
+      "name": "[mobile] 콘솔/페이지 오류 0",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "[desktop] 첫 화면 카드 24건",
+      "ok": true,
+      "detail": 24
+    },
+    {
+      "name": "[desktop] 결과 줄에 총 112건",
+      "ok": true,
+      "detail": "112건 중 24건 표시 · 총 112건 수록"
+    },
+    {
+      "name": "[desktop] 더 보기 버튼 표시",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] 더 보기 → 48건",
+      "ok": true,
+      "detail": 48
+    },
+    {
+      "name": "[desktop] KPI 총계 112",
+      "ok": true,
+      "detail": "112건"
+    },
+    {
+      "name": "[desktop] 가로 스크롤 없음",
+      "ok": true,
+      "detail": {
+        "sw": 1280,
+        "iw": 1280
+      }
+    },
+    {
+      "name": "[desktop] 지도 17개 시도",
+      "ok": true,
+      "detail": 17
+    },
+    {
+      "name": "[desktop] 지도 버블 17개",
+      "ok": true,
+      "detail": 17
+    },
+    {
+      "name": "[desktop] 지도 클릭 지역 필터",
+      "ok": true,
+      "detail": "제주 / 1건"
+    },
+    {
+      "name": "[desktop] URL에 지역 반영",
+      "ok": true,
+      "detail": "http://127.0.0.1:8777/?region=%EC%A0%9C%EC%A3%BC"
+    },
+    {
+      "name": "[desktop] 지역 필터 해제",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] 지도 키보드 선택",
+      "ok": true,
+      "detail": 24
+    },
+    {
+      "name": "[desktop] 전국 집계 모드",
+      "ok": true,
+      "detail": "전국 대학 시국선언 집계(참고) · 2026-12-14 22:15 기준 "
+    },
+    {
+      "name": "[desktop] 대학 필터(58건 중 24 표시)",
+      "ok": true,
+      "detail": "24 / 58건 중 24건 표시 · 총 112건 수록"
+    },
+    {
+      "name": "[desktop] 검색 '부산'",
+      "ok": true,
+      "detail": 10
+    },
+    {
+      "name": "[desktop] KPI 법조·국제기구 23",
+      "ok": true,
+      "detail": 23
+    },
+    {
+      "name": "[desktop] 해외·국제기구 패널 10건",
+      "ok": true,
+      "detail": 10
+    },
+    {
+      "name": "[desktop] 타임라인 11개",
+      "ok": true,
+      "detail": 11
+    },
+    {
+      "name": "[desktop] 라인차트 7포인트",
+      "ok": true,
+      "detail": 7
+    },
+    {
+      "name": "[desktop] 막대차트 4개",
+      "ok": true,
+      "detail": 4
+    },
+    {
+      "name": "[desktop] 딥링크 복원(대학+경북) 7",
+      "ok": true,
+      "detail": 7
+    },
+    {
+      "name": "[desktop] 콘솔/페이지 오류 0",
+      "ok": true,
+      "detail": []
+    }
+  ],
+  "errors": [],
+  "console": []
+}

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>조희대 대법원장 탄핵 반대·우려 의견 지도 | 기록 아카이브</title>
+<meta name="description" content="공개 보도와 공식 성명을 기준으로 조희대 대법원장 탄핵소추에 대한 대학·고교·법조·시민사회·언론·외신의 반대·비판·우려 입장을 출처와 함께 정리한 기록 아카이브." />
+<meta name="theme-color" content="#12203a" />
+<meta property="og:title" content="조희대 대법원장 탄핵 반대·우려 의견 지도" />
+<meta property="og:description" content="대학·고교·법조·시민사회·언론·외신의 공개 입장을 지역·분야·시간순으로 정리한 기록 아카이브 (2026.12.14 기준)." />
+<meta property="og:type" content="website" />
+<link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+<a class="skip" href="#list-section">목록으로 바로가기</a>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-main">
+      <p class="eyebrow">기록 아카이브 · 2026년 12월</p>
+      <h1>조희대 대법원장 탄핵<br /><span class="hl">반대·우려</span> 의견 지도</h1>
+      <p class="lede">
+        대학과 고등학교, 법조인과 법조단체, 시민사회, 국내 언론과 외신이
+        공개 보도와 공식 성명을 통해 밝힌 <strong>반대·비판·우려</strong> 입장을
+        지역과 분야, 시간순으로 정리했습니다.
+      </p>
+      <ul class="meta-chips" aria-label="기준 정보">
+        <li>기준 <b id="meta-asof">2026년 12월 14일 23:40</b></li>
+        <li>수록 <b id="meta-count">—</b></li>
+        <li>출처 <b id="meta-sources">—</b>곳</li>
+        <li class="chip-note">찬성 입장은 수록하지 않음</li>
+      </ul>
+    </div>
+    <aside class="hero-side" aria-label="아카이브 범위 요약">
+      <p class="hs-title">이 지도에 대하여</p>
+      <dl>
+        <dt>담은 것</dt>
+        <dd>대학·고교·법조·시민사회·언론·외신의 반대·비판·우려</dd>
+        <dt>담지 않은 것</dt>
+        <dd>탄핵 찬성 입장과 중립 보도</dd>
+        <dt>기준</dt>
+        <dd>공개 보도와 공식 성명, 항목별 출처 표기</dd>
+      </dl>
+    </aside>
+  </div>
+</header>
+
+<div class="context-bar">
+  <div class="wrap">
+    <span class="ctx-label">배경</span>
+    <p id="context-text">—</p>
+  </div>
+</div>
+
+<section class="kpi-section" aria-labelledby="kpi-title">
+  <div class="wrap">
+    <h2 id="kpi-title" class="sr-only">분야별 수록 현황</h2>
+    <div class="kpis" id="kpis"></div>
+  </div>
+</section>
+
+<div class="toolbar" id="toolbar">
+  <div class="wrap toolbar-inner">
+    <div class="chips" id="category-chips" role="group" aria-label="분야 필터"></div>
+    <div class="searchbox">
+      <label class="sr-only" for="search">기관·키워드·지역 검색</label>
+      <input id="search" type="search" placeholder="기관·키워드·지역 검색" autocomplete="off" />
+      <button type="button" id="search-clear" aria-label="검색어 지우기" hidden>×</button>
+    </div>
+  </div>
+</div>
+
+<main>
+  <section class="section" id="map-section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>지역별 분포</h2>
+          <p class="section-sub">시·도를 누르면 해당 지역의 발표 기관만 모아 봅니다. 숫자는 이 아카이브에 수록된 건수입니다.</p>
+        </div>
+        <div class="legend" id="map-legend" aria-hidden="true">
+          <span>0</span><i class="l0"></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i><span>11+</span>
+        </div>
+      </div>
+
+      <div class="map-layout">
+        <div class="map-card">
+          <div class="map-tools">
+            <button type="button" class="ghost-btn is-on" id="map-mode-archive">이 아카이브 수록</button>
+            <button type="button" class="ghost-btn" id="map-mode-national">전국 대학 집계(참고)</button>
+          </div>
+          <div class="map-stage">
+            <svg id="korea-map" role="img" aria-labelledby="map-title">
+              <title id="map-title">대한민국 시·도별 수록 건수 지도</title>
+              <g id="map-provinces"></g>
+              <g id="map-bubbles"></g>
+            </svg>
+            <div class="map-tip" id="map-tip" hidden></div>
+          </div>
+          <p class="map-note" id="map-note"></p>
+        </div>
+
+        <aside class="panel" aria-live="polite">
+          <div class="panel-tabs" role="tablist">
+            <button type="button" role="tab" aria-selected="true" data-panel="region" id="tab-region">지역</button>
+            <button type="button" role="tab" aria-selected="false" data-panel="global" id="tab-global">해외·국제기구</button>
+          </div>
+          <div class="panel-body" id="panel-region"></div>
+          <div class="panel-body" id="panel-global" hidden></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="timeline-section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>시간순 타임라인</h2>
+          <p class="section-sub">국회 가결 전후로 이어진 주요 발표와 대학가 확산 추이입니다. 집계 기관과 기준이 달라 시점별 수치를 그대로 비교하면 안 됩니다.</p>
+        </div>
+      </div>
+      <div class="chart-grid">
+        <figure class="chart-card">
+          <figcaption>
+            <span class="chart-title">대학 시국선언 누적 추이</span>
+            <span class="chart-unit">단위: 개 대학</span>
+          </figcaption>
+          <div id="chart-line" class="chart-body"></div>
+          <p class="chart-foot" id="chart-line-foot"></p>
+        </figure>
+        <figure class="chart-card">
+          <figcaption>
+            <span class="chart-title">일자별 학생회 명의 성명</span>
+            <span class="chart-unit">단위: 건</span>
+          </figcaption>
+          <div id="chart-bar" class="chart-body"></div>
+          <p class="chart-foot" id="chart-bar-foot"></p>
+        </figure>
+      </div>
+
+      <ol class="timeline" id="timeline"></ol>
+    </div>
+  </section>
+
+  <section class="section" id="list-section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>수록 목록</h2>
+          <p class="section-sub" id="result-line">—</p>
+        </div>
+        <div class="share-wrap">
+          <button type="button" class="ghost-btn" id="share-btn">이 화면 링크 복사</button>
+          <span class="share-toast" id="share-toast" hidden>링크를 복사했습니다</span>
+        </div>
+      </div>
+
+      <div class="active-filters" id="active-filters" hidden></div>
+      <div class="cards" id="cards"></div>
+      <div class="more-wrap" id="more-wrap" hidden>
+        <button type="button" class="more-btn" id="more-btn">더 보기</button>
+      </div>
+      <p class="empty" id="empty" hidden>조건에 맞는 항목이 없습니다. 필터나 검색어를 바꿔 보세요.</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="petition-section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>국민 참여 지표</h2>
+          <p class="section-sub">기관·단체 성명과 별도로 진행된 온라인 서명·청원 현황입니다.</p>
+        </div>
+      </div>
+      <div class="petitions" id="petitions"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <h2>범위와 원칙</h2>
+    <p id="scope-text">—</p>
+    <div class="footer-cols">
+      <div>
+        <h3>수록 기준</h3>
+        <ul>
+          <li>공개 보도 또는 발표 주체의 공식 채널로 확인된 항목만 수록했습니다.</li>
+          <li>각 항목에 발표 주체·일자·요지·출처를 함께 표기했습니다.</li>
+          <li>기관의 성명이 곧 그 기관 구성원 전체의 의견을 뜻하지는 않습니다.</li>
+          <li>탄핵에 찬성하는 입장과 중립적 보도는 수록 대상에서 제외했습니다.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>읽을 때 유의할 점</h3>
+        <ul>
+          <li>이 지도는 전체 여론의 분포가 아니라 한쪽 입장의 기록입니다.</li>
+          <li>일부 항목은 발표 일자가 확인되지 않아 날짜 없이 표기했습니다.</li>
+          <li>외신은 반대 성명을 낸 것이 아니라 사법부 독립 우려를 보도한 경우가 많습니다.</li>
+          <li>인용문은 보도에 실린 표현을 그대로 옮겼습니다.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-meta">
+      <span id="footer-meta">—</span> · 데이터 <code>data/declarations.json</code>
+    </p>
+    <p class="footer-meta">
+      갱신 방법: <code>data/declarations.json</code>의 <code>items</code> 배열에 항목을 더하면 지도·차트·목록·건수가 자동으로 반영됩니다.
+    </p>
+  </div>
+</footer>
+
+<script src="assets/korea-geo.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

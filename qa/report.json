@@ -6,9 +6,9 @@
       "detail": 24
     },
     {
-      "name": "[mobile] 결과 줄에 총 233건",
+      "name": "[mobile] 결과 줄에 총 235건",
       "ok": true,
-      "detail": "233건 중 24건 표시 · 총 233건 수록"
+      "detail": "235건 중 24건 표시 · 총 235건 수록"
     },
     {
       "name": "[mobile] 더 보기 버튼 표시",
@@ -21,9 +21,9 @@
       "detail": 48
     },
     {
-      "name": "[mobile] KPI 총계 233",
+      "name": "[mobile] KPI 총계 235",
       "ok": true,
-      "detail": "233건"
+      "detail": "235건"
     },
     {
       "name": "[mobile] 가로 스크롤 없음",
@@ -71,7 +71,7 @@
     {
       "name": "[mobile] 대학 필터(134건 중 24 표시)",
       "ok": true,
-      "detail": "24 / 134건 중 24건 표시 · 총 233건 수록"
+      "detail": "24 / 134건 중 24건 표시 · 총 235건 수록"
     },
     {
       "name": "[mobile] 검색 '부산'",
@@ -114,14 +114,14 @@
       "detail": "0\n17+\n개 대학"
     },
     {
-      "name": "[mobile] 판사회의 표 22행",
+      "name": "[mobile] 판사회의 표 24행",
       "ok": true,
-      "detail": 22
+      "detail": 24
     },
     {
       "name": "[mobile] 판사회의 예정 행 표시",
       "ok": true,
-      "detail": 7
+      "detail": 9
     },
     {
       "name": "[mobile] 칩 '입장 표명' 필터 11행",
@@ -129,9 +129,9 @@
       "detail": 11
     },
     {
-      "name": "[mobile] 칩 '예정' 필터 7행",
+      "name": "[mobile] 칩 '예정' 필터 9행",
       "ok": true,
-      "detail": 7
+      "detail": 9
     },
     {
       "name": "[mobile] 칩 aria-pressed 반영",
@@ -139,14 +139,14 @@
       "detail": "true"
     },
     {
-      "name": "[mobile] 칩 '전체' 복귀 22행",
+      "name": "[mobile] 칩 '전체' 복귀 24행",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "[mobile] 요약 문구 복사(수록 233건·판사회의 포함)",
+      "name": "[mobile] 요약 문구 복사(수록 235건·판사회의 포함)",
       "ok": true,
-      "detail": "조희대 대법원장 탄핵 반대·우려 의견 지도 (2026년 12월 15일 03:00 기준)\n조건: 전체\n수록 233건 (대학 134 · 고교·중등 8 · 법조 38 · 시민단체 19 · 언론 22 · 외신 6 · 국제기"
+      "detail": "조희대 대법원장 탄핵 반대·우려 의견 지도 (2026년 12월 15일 03:50 기준)\n조건: 전체\n수록 235건 (대학 134 · 고교·중등 8 · 법조 38 · 시민단체 19 · 언론 24 · 외신 6 · 국제기"
     },
     {
       "name": "[mobile] 딥링크 복원(대학+경북) 12",
@@ -164,9 +164,9 @@
       "detail": 24
     },
     {
-      "name": "[desktop] 결과 줄에 총 233건",
+      "name": "[desktop] 결과 줄에 총 235건",
       "ok": true,
-      "detail": "233건 중 24건 표시 · 총 233건 수록"
+      "detail": "235건 중 24건 표시 · 총 235건 수록"
     },
     {
       "name": "[desktop] 더 보기 버튼 표시",
@@ -179,9 +179,9 @@
       "detail": 48
     },
     {
-      "name": "[desktop] KPI 총계 233",
+      "name": "[desktop] KPI 총계 235",
       "ok": true,
-      "detail": "233건"
+      "detail": "235건"
     },
     {
       "name": "[desktop] 가로 스크롤 없음",
@@ -229,7 +229,7 @@
     {
       "name": "[desktop] 대학 필터(134건 중 24 표시)",
       "ok": true,
-      "detail": "24 / 134건 중 24건 표시 · 총 233건 수록"
+      "detail": "24 / 134건 중 24건 표시 · 총 235건 수록"
     },
     {
       "name": "[desktop] 검색 '부산'",
@@ -272,14 +272,14 @@
       "detail": "0\n17+\n개 대학"
     },
     {
-      "name": "[desktop] 판사회의 표 22행",
+      "name": "[desktop] 판사회의 표 24행",
       "ok": true,
-      "detail": 22
+      "detail": 24
     },
     {
       "name": "[desktop] 판사회의 예정 행 표시",
       "ok": true,
-      "detail": 7
+      "detail": 9
     },
     {
       "name": "[desktop] 칩 '입장 표명' 필터 11행",
@@ -287,9 +287,9 @@
       "detail": 11
     },
     {
-      "name": "[desktop] 칩 '예정' 필터 7행",
+      "name": "[desktop] 칩 '예정' 필터 9행",
       "ok": true,
-      "detail": 7
+      "detail": 9
     },
     {
       "name": "[desktop] 칩 aria-pressed 반영",
@@ -297,14 +297,14 @@
       "detail": "true"
     },
     {
-      "name": "[desktop] 칩 '전체' 복귀 22행",
+      "name": "[desktop] 칩 '전체' 복귀 24행",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "[desktop] 요약 문구 복사(수록 233건·판사회의 포함)",
+      "name": "[desktop] 요약 문구 복사(수록 235건·판사회의 포함)",
       "ok": true,
-      "detail": "조희대 대법원장 탄핵 반대·우려 의견 지도 (2026년 12월 15일 03:00 기준)\n조건: 전체\n수록 233건 (대학 134 · 고교·중등 8 · 법조 38 · 시민단체 19 · 언론 22 · 외신 6 · 국제기"
+      "detail": "조희대 대법원장 탄핵 반대·우려 의견 지도 (2026년 12월 15일 03:50 기준)\n조건: 전체\n수록 235건 (대학 134 · 고교·중등 8 · 법조 38 · 시민단체 19 · 언론 24 · 외신 6 · 국제기"
     },
     {
       "name": "[desktop] 딥링크 복원(대학+경북) 12",

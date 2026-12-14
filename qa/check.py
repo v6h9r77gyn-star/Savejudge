@@ -15,6 +15,7 @@ UNIV = sum(1 for i in DATA if i["category"] == "university")
 LEGALORG = sum(1 for i in DATA if i["category"] in ("legal", "intlorg"))
 GLOBAL = sum(1 for i in DATA if i["category"] in ("intlorg", "foreign"))
 GYEONGBUK_UNIV = sum(1 for i in DATA if i["category"] == "university" and i["region"] == "경북")
+AGG_TOTAL = json.load(open("/workspace/judicial-map/data/declarations.json", encoding="utf-8"))["regions"]["aggregate"]["total_universities"]
 PAGE = 24
 
 
@@ -88,7 +89,7 @@ def run(pw, label, viewport, dpr=2, full=False):
     pg.locator("#map-mode-national").click()
     pg.wait_for_timeout(300)
     note = pg.locator("#map-note").inner_text()
-    check(f"[{label}] 전국 집계 모드", "137" in note, note[:40])
+    check(f"[{label}] 전국 집계 모드", str(AGG_TOTAL) in note, note[:60])
     pg.locator("#map-mode-archive").click()
     pg.wait_for_timeout(250)
 
